@@ -1,0 +1,1269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ARC Procurement and Contracting Policy Quick Guide</title>
+<meta name="claude:search" content="An interactive quick guide to the Atlanta Regional Commission’s Procurement and Contracting Policy, effective January 1, 2027. Staff look up which competition method, process approval and contract signature a purchase needs, run calculators for total anticipated cost, contract amendments and contract term limits, and work through a filtered procurement checklist. Gold header with chapter tabs, threshold scale, decision tree, approval workflows and a policy outline; also called a procurement dashboard, purchasing thresholds guide or contracting cheat sheet.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Barlow+Condensed:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --gold:#F7B51E; --gold-soft:#FFF3D1;
+  --ink:#1E2733; --muted:#5B6572; --line:#E2E5E9; --paper:#FFFFFF; --panel:#F6F7F9;
+  --teal:#23918C; --teal-soft:#E1F3F2;
+  --blue:#4468B8; --blue-soft:#E5ECF9;
+  --olive:#7F9430; --olive-soft:#EEF3DC;
+  --stop:#D9434A; --stop-soft:#FCE7E8;
+  --body:"Barlow", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --cond:"Barlow Condensed", "Arial Narrow", "Segoe UI", sans-serif;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+  color-scheme:light dark;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --gold:#F7B51E; --gold-soft:#3A2F12;
+    --ink:#ECEFF3; --muted:#A3ABB6; --line:#2E3742; --paper:#141A21; --panel:#1B232C;
+    --teal:#47BDB7; --teal-soft:#15302F;
+    --blue:#7C9CE6; --blue-soft:#1A2640;
+    --olive:#AFC45A; --olive-soft:#252D14;
+    --stop:#F0676D; --stop-soft:#3A1A1C;
+  }
+}
+:root[data-theme="dark"]{
+  --gold:#F7B51E; --gold-soft:#3A2F12;
+  --ink:#ECEFF3; --muted:#A3ABB6; --line:#2E3742; --paper:#141A21; --panel:#1B232C;
+  --teal:#47BDB7; --teal-soft:#15302F;
+  --blue:#7C9CE6; --blue-soft:#1A2640;
+  --olive:#AFC45A; --olive-soft:#252D14;
+  --stop:#F0676D; --stop-soft:#3A1A1C;
+}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 110px);scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.55}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:30;background:var(--gold)}
+img,svg{max-width:100%}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+
+/* Header: title bar + chapter bar */
+.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--paper);box-shadow:0 1px 0 var(--line)}
+.nav-inner{max-width:1120px;margin:0 auto;padding:0 20px}
+.nav-top{background:var(--gold);color:#1E2733}
+.nav-top .nav-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:46px}
+.brand{font-family:var(--cond);font-size:21px;font-weight:700;letter-spacing:.01em;text-decoration:none;line-height:1.15;padding:6px 0}
+.eff{font-size:14px;font-weight:600;white-space:nowrap}
+.chapter-bar .nav-inner{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px;padding-top:6px;padding-bottom:6px}
+.chapter-bar a{display:flex;align-items:center;justify-content:center;text-align:center;text-decoration:none;font-weight:600;font-size:15px;line-height:1.2;color:var(--muted);padding:8px 6px;border-radius:8px;white-space:nowrap}
+.chapter-bar a:hover{color:var(--ink);background:var(--panel)}
+.chapter-bar a[aria-current="page"]{color:var(--ink);background:var(--gold-soft);box-shadow:inset 0 -3px 0 var(--gold)}
+.chapters .chapter-bar .nav-inner{flex-wrap:nowrap}
+.nav.rows .chapter-bar .nav-inner{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:4px}
+.nav.rows .chapter-bar a{white-space:normal}
+@media (max-width:860px){.nav.rows .chapter-bar .nav-inner{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media (max-width:760px){.nav{position:relative}}
+@media (max-width:520px){
+  .brand{font-size:19px}
+  .eff{display:none}
+  .nav.rows .chapter-bar .nav-inner{grid-template-columns:repeat(3,minmax(0,1fr));padding-left:12px;padding-right:12px}
+  .chapter-bar a{font-size:14px;padding:8px 4px;min-height:44px}
+}
+.chapters [data-chapter][hidden]{display:none}
+[data-chapter] h1:focus,[data-chapter] h2:focus{outline:none}
+.chapters [data-chapter]{min-height:calc(100vh - 220px)}
+.chapters section{padding-top:36px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px;padding-top:18px;border-top:1px solid var(--line)}
+.pager a{display:flex;flex-direction:column;text-decoration:none;padding:10px 14px;border:2px solid var(--line);border-radius:10px;min-width:0;max-width:48%}
+.pager a:hover{border-color:var(--gold)}
+.pager a.next{margin-left:auto;text-align:right}
+.pager small{color:var(--muted);font-size:13px;font-weight:600}
+.pager span{font-family:var(--cond);font-size:20px;font-weight:700;line-height:1.15}
+
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+section{padding:56px 0 8px}
+h1,h2,h3,h4{font-family:var(--cond);line-height:1.1;margin:0}
+h1{font-size:clamp(40px,7vw,72px);font-weight:700;letter-spacing:-.01em}
+h2{font-size:clamp(30px,4vw,40px);font-weight:700;margin-bottom:6px}
+h3{font-size:22px;font-weight:600}
+h3.sub-h{margin:38px 0 4px}
+.lede{color:var(--muted);max-width:68ch;margin:6px 0 24px}
+p{max-width:72ch}
+
+/* Even grids: always fill complete rows */
+.g2,.g3,.g4{display:grid;gap:22px}
+.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media (max-width:900px){.g3{grid-template-columns:minmax(0,1fr)}.g4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:700px){.g2{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:520px){.g4{grid-template-columns:minmax(0,1fr)}}
+.mt{margin-top:26px}
+
+/* Hero */
+.hero{padding:40px 0 24px;position:relative}
+.bars{display:flex;gap:6px;height:56px;align-items:flex-end;margin-bottom:22px}
+.bars i{display:block;width:14px;border-radius:2px;opacity:.85}
+.hero p.sub{font-size:19px;max-width:66ch;color:var(--muted);margin:14px 0 0}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px;align-items:start;margin-top:30px}
+@media (max-width:860px){.hero-grid{grid-template-columns:minmax(0,1fr)}}
+.summary{border-left:6px solid var(--gold);padding:4px 0 4px 20px}
+.summary h3{margin-bottom:10px}
+.summary ul{margin:0;padding-left:20px}
+.summary li{margin:6px 0;font-size:16px}
+@media (max-width:860px){.hero-grid .finder{order:-1}}
+
+/* Approval finder */
+.finder{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px}
+.finder h3{margin-bottom:4px}
+.finder .hint{color:var(--muted);font-size:15px;margin:0 0 16px}
+.field{margin-bottom:14px}
+.field>label,.field>.fl{display:block;font-weight:600;font-size:15px;margin-bottom:6px}
+.seg{display:flex;flex-wrap:wrap;gap:6px}
+.seg button{font:inherit;font-size:15px;font-weight:600;border:2px solid var(--line);background:var(--paper);color:var(--ink);padding:8px 12px;border-radius:8px;cursor:pointer}
+.seg button[aria-pressed="true"]{border-color:var(--gold);background:var(--gold-soft)}
+.seg.even{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.seg.even button{padding:8px 6px;text-align:center;line-height:1.25}
+.amount{display:flex;align-items:center;border:2px solid var(--line);border-radius:8px;background:var(--paper);max-width:260px}
+.amount span{padding:0 10px;font-weight:700;color:var(--muted)}
+.amount input{font:inherit;font-size:20px;font-weight:600;border:0;background:transparent;color:var(--ink);padding:8px 10px 8px 0;width:100%;min-width:0;font-variant-numeric:tabular-nums}
+.amount input:focus{outline:none}
+.amount:focus-within{border-color:var(--gold)}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+@media (max-width:520px){.opts{grid-template-columns:minmax(0,1fr)}}
+.opts label{display:flex;align-items:flex-start;gap:8px;font-size:14.5px;font-weight:600;border:2px solid var(--line);border-radius:8px;padding:7px 10px;background:var(--paper);cursor:pointer;line-height:1.3}
+.opts label:has(input:checked){border-color:var(--gold);background:var(--gold-soft)}
+.opts input{accent-color:var(--gold);width:16px;height:16px;margin:1px 0 0;flex:none}
+.opts label[aria-disabled="true"]{opacity:.45;cursor:not-allowed}
+.tier-tag{margin:18px 0 0;padding:10px 14px;border-radius:8px;border-left:6px solid var(--ink);background:var(--paper);border-top:1px solid var(--line);border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.tier-tag b{display:block;font-family:var(--cond);font-size:22px;line-height:1.1}
+.tier-tag span{font-size:14px;color:var(--muted);font-weight:600}
+.chain{list-style:none;margin:10px 0 0;padding:0;counter-reset:s}
+.chain li{position:relative;padding:8px 12px 8px 44px;margin-bottom:6px;background:var(--paper);border:1px solid var(--line);border-radius:8px;font-size:15px}
+.chain li::before{counter-increment:s;content:counter(s);position:absolute;left:10px;top:8px;width:24px;height:24px;border-radius:50%;background:var(--ink);color:var(--paper);font-weight:700;font-size:13px;display:grid;place-items:center}
+.chain li b{display:block;font-size:16px}
+.chain li.added{border-color:var(--gold);background:var(--gold-soft)}
+.alerts{margin-top:12px;display:grid;gap:8px}
+.alert{font-size:14.5px;padding:10px 12px;border-radius:8px;border-left:4px solid var(--gold);background:var(--gold-soft)}
+.alert.stop{border-left-color:var(--stop);background:var(--stop-soft)}
+.alert.ok{border-left-color:var(--teal);background:var(--teal-soft)}
+
+/* Tier colors */
+.c1{--tc:var(--teal);--ts:var(--teal-soft)}
+.c2{--tc:var(--blue);--ts:var(--blue-soft)}
+.c3{--tc:var(--olive);--ts:var(--olive-soft)}
+.c4{--tc:var(--gold);--ts:var(--gold-soft)}
+.tier-tag[class*="c"]{border-left-color:var(--tc)}
+
+/* Threshold scale */
+.scale{position:relative;margin:28px 0 8px;padding-top:4px}
+.scale-track{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-radius:10px;overflow:hidden;border:1px solid var(--line)}
+.scale-track div{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:64px;font-family:var(--cond);font-weight:700;font-size:19px;line-height:1.1;text-align:center;padding:8px;background:var(--ts);box-shadow:inset 0 -5px 0 var(--tc)}
+.scale-track div small{font-family:var(--body);font-size:13px;font-weight:600;color:var(--muted);margin-top:3px}
+.ticks{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:6px;font-weight:700;font-size:15px;font-variant-numeric:tabular-nums}
+.ticks span:last-child{display:flex;justify-content:space-between}
+@media (max-width:640px){.scale-track div{font-size:16px;min-height:72px}.scale-track div small{font-size:12px}.ticks{font-size:12.5px}}
+.markers{margin-top:26px;gap:18px 22px}
+.marker{border-top:4px solid var(--gold);padding-top:10px}
+.marker .amt{font-family:var(--cond);font-size:34px;font-weight:700;line-height:1}
+.marker ul{margin:8px 0 0;padding-left:18px;font-size:15px}
+.marker li{margin:4px 0}
+
+/* Tables */
+.tbl-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:12px;margin-top:10px}
+table{border-collapse:collapse;width:100%;min-width:680px;font-size:15.5px}
+th,td{padding:11px 14px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+thead th{background:var(--panel);font-family:var(--cond);font-size:18px;font-weight:600}
+tbody tr:last-child td{border-bottom:0}
+td.tc{border-left:6px solid var(--tc)}
+thead th.tb{border-bottom:4px solid var(--tc)}
+td.c,th.c{text-align:center}
+.dash{color:var(--muted)}
+td .no,.no{color:var(--muted)}
+.pill{display:inline-block;font-weight:700;font-size:13.5px;padding:3px 10px;border-radius:99px;white-space:nowrap}
+.yes{background:var(--ink);color:var(--paper)}
+.cond{background:var(--gold-soft);color:var(--ink);border:1px solid var(--gold)}
+
+/* Flowchart */
+.flow{display:flex;flex-direction:column;align-items:center;margin-top:16px}
+.node{border:2px solid var(--ink);border-radius:10px;padding:12px 16px;background:var(--paper);text-align:center;max-width:440px;font-weight:600;line-height:1.35}
+.node small{display:block;font-weight:400;color:var(--muted);font-size:14px;margin-top:3px}
+.q{border-style:dashed;background:var(--panel)}
+.end{border-width:3px;border-color:var(--tc);background:var(--ts);width:100%;max-width:224px;min-height:118px;display:flex;flex-direction:column;justify-content:center}
+.end b{display:block;font-family:var(--cond);font-size:19px;line-height:1.1}
+.down{width:2px;height:26px;background:var(--ink);position:relative}
+.down::after{content:"";position:absolute;bottom:-1px;left:-5px;border:6px solid transparent;border-top:8px solid var(--ink);border-bottom:0}
+.lbl{font-size:13px;font-weight:700;color:var(--muted);margin:2px 0}
+.branch{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;width:100%;max-width:960px;position:relative;padding-top:18px}
+.branch::before{content:"";position:absolute;top:0;left:25%;right:25%;height:2px;background:var(--ink)}
+.branch>div{display:flex;flex-direction:column;align-items:center;position:relative}
+.branch>div::before{content:"";width:2px;height:18px;background:var(--ink);position:absolute;top:-18px}
+@media (max-width:640px){
+  .branch{grid-template-columns:minmax(0,1fr);padding-top:0}
+  .branch::before,.branch>div::before{display:none}
+  .branch>div{border-left:3px solid var(--line);padding-left:10px;margin-top:10px;align-items:stretch}
+  .end{max-width:none}
+}
+
+/* Workflow pipes */
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px;border-bottom:1px solid var(--line)}
+.tabs button{font:inherit;font-weight:600;border:0;border-bottom:4px solid transparent;background:none;color:var(--muted);padding:8px 12px;cursor:pointer;font-size:16px;margin-bottom:-1px}
+.tabs button[aria-selected="true"]{color:var(--ink);border-color:var(--tc,var(--gold))}
+.pipe{display:flex;align-items:stretch;margin-top:18px;overflow-x:auto;padding-bottom:8px}
+.stage{flex:1 0 170px;background:var(--panel);border:1px solid var(--line);border-top:4px solid var(--tc,var(--ink));border-radius:10px;padding:12px 14px}
+.stage .step{font-size:13px;font-weight:700;color:var(--muted)}
+.stage .who{font-family:var(--cond);font-size:19px;font-weight:700;line-height:1.1;min-height:2.2em;display:flex;align-items:flex-end}
+.stage .when{display:inline-block;margin:6px 0;font-size:13px;font-weight:700;padding:2px 8px;border-radius:99px;background:var(--ink);color:var(--paper)}
+.stage .when.c{background:var(--gold);color:#1E2733}
+.stage p{font-size:14.5px;margin:0;color:var(--muted)}
+.arrow{flex:0 0 22px;display:grid;place-items:center;color:var(--muted);font-weight:700}
+.panel-note{font-size:14.5px;color:var(--muted);margin-top:8px}
+
+/* Boxes and lists */
+.box{border:1px solid var(--line);border-radius:12px;padding:18px;display:flex;flex-direction:column}
+.box h3{margin-bottom:8px}
+.box ul{margin:0;padding-left:18px;font-size:15.5px}
+.box li{margin:5px 0}
+.box p{font-size:15.5px;margin:0}
+.box .ref{display:block;font-size:13px;font-weight:600;color:var(--muted);margin-top:auto;padding-top:12px}
+.no-list,.yes-list{display:grid;gap:8px;margin-top:10px}
+.no-list div,.yes-list div{border-radius:8px;padding:10px 12px;font-weight:600;font-size:15px;line-height:1.3;display:flex;align-items:center;gap:6px}
+.no-list.stack,.chain.stack{grid-template-columns:minmax(0,1fr)}
+.no-list.stack div{min-height:65px;font-size:16px}
+.no-list.stack div small{display:block;font-weight:400;color:var(--muted);font-size:14px}
+.no-list div{background:var(--stop-soft);border:1px solid var(--stop)}
+.no-list div::before{content:"✕";color:var(--stop);flex:none}
+.yes-list div{background:var(--teal-soft);border:1px solid var(--teal)}
+.yes-list div::before{content:"✓";color:var(--teal);flex:none}
+.case{border-top:4px solid var(--blue);padding-top:10px}
+.case b{display:block;font-family:var(--cond);font-size:22px;line-height:1.1;margin-bottom:4px}
+.case p{font-size:15.5px;margin:0}
+.route{border:2px solid var(--line);border-radius:12px;padding:16px 18px;background:var(--panel);display:flex;flex-direction:column}
+.route h3{margin-bottom:6px}
+.route p{font-size:15.5px;margin:0}
+.route .ref{display:block;font-size:13px;font-weight:600;color:var(--muted);margin-top:auto;padding-top:10px}
+
+/* Ladder */
+.ladder{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:12px;border-radius:12px;overflow:hidden;border:1px solid var(--line)}
+.ladder .step{padding:16px;font-size:15.5px}
+.ladder .step b{font-family:var(--cond);font-size:22px;display:block}
+.ladder .step:nth-child(1){background:var(--gold-soft)}
+.ladder .step:nth-child(2){background:color-mix(in srgb,var(--gold-soft) 50%,var(--stop-soft))}
+.ladder .step:nth-child(3){background:var(--stop-soft)}
+@media (max-width:700px){.ladder{grid-template-columns:minmax(0,1fr)}}
+
+/* Calculators */
+.calc-tabs{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 0}
+.calc-tabs button{font:inherit;font-weight:600;font-size:15.5px;border:2px solid var(--line);background:var(--paper);color:var(--ink);padding:9px 14px;border-radius:10px 10px 0 0;border-bottom:0;cursor:pointer}
+.calc-tabs button[aria-selected="true"]{background:var(--panel);border-color:var(--gold)}
+.calc{background:var(--panel);border:2px solid var(--gold);border-radius:0 12px 12px 12px;padding:22px}
+.calc[hidden]{display:none}
+.calc-grid{display:grid;grid-template-columns:300px minmax(0,1fr);gap:28px;align-items:start}
+@media (max-width:860px){.calc-grid{grid-template-columns:minmax(0,1fr)}}
+.inputs label{display:block;font-weight:600;font-size:15px;margin-bottom:14px}
+.inputs .amount{margin-top:6px;max-width:none}
+.inputs .amount input{font-size:18px}
+.inputs input[type=number]{display:block;font:inherit;font-size:18px;font-weight:600;margin-top:6px;padding:8px 10px;border:2px solid var(--line);border-radius:8px;background:var(--paper);color:var(--ink);width:100%;font-variant-numeric:tabular-nums}
+.inputs input[type=number]:focus{outline:none;border-color:var(--gold)}
+.inputs .row2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.inputs .chk{display:flex;gap:8px;align-items:flex-start;font-weight:500;font-size:15px;margin:0 0 8px}
+.inputs .chk input{margin-top:4px;accent-color:var(--gold)}
+.opt-l{font-weight:400;color:var(--muted);font-size:13.5px}
+.kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+@media (max-width:640px){.kpis{grid-template-columns:minmax(0,1fr)}}
+.kpi{background:var(--paper);border:1px solid var(--line);border-top:5px solid var(--ink);border-radius:8px;padding:12px 14px;display:flex;flex-direction:column}
+.kpi span{display:block;font-size:14px;font-weight:600;color:var(--muted)}
+.kpi b{display:block;font-family:var(--cond);font-size:26px;line-height:1.1;margin:4px 0;font-variant-numeric:tabular-nums}
+.kpi small{color:var(--muted);font-size:13px;margin-top:auto}
+.kpi.ok{border-top-color:var(--teal)} .kpi.warn{border-top-color:var(--gold)} .kpi.bad{border-top-color:var(--stop)} .kpi.info{border-top-color:var(--blue)}
+.kpi.tier{border-top-color:var(--tc)}
+.band{position:relative;margin:46px 0 30px}
+.band-track{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-radius:8px;overflow:hidden;font-weight:600;font-size:13.5px;text-align:center}
+.band-track div{padding:9px 4px;background:var(--ts);box-shadow:inset 0 -4px 0 var(--tc);line-height:1.2}
+.band-ticks{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:5px;font-size:12.5px;font-weight:700;color:var(--muted);font-variant-numeric:tabular-nums}
+.band-ticks span:last-child{display:flex;justify-content:space-between}
+.pin{position:absolute;top:-14px;height:calc(100% - 4px);width:3px;background:var(--ink);transform:translateX(-1px);transition:left .2s}
+.pin span{position:absolute;top:-21px;left:50%;transform:translateX(-50%);white-space:nowrap;font-size:12.5px;font-weight:700;background:var(--ink);color:var(--paper);padding:1px 8px;border-radius:99px}
+.pin.alt{background:var(--muted)}
+.pin.alt span{background:var(--muted);color:var(--paper)}
+@media (prefers-reduced-motion: reduce){.pin{transition:none}}
+.termbar{position:relative;margin:44px 0 30px}
+.term-track{position:relative;height:30px;border-radius:6px;background:var(--paper);border:1px solid var(--line);overflow:hidden}
+.term-track i{position:absolute;top:0;bottom:0;border-right:2px solid var(--paper)}
+.term-track i.base{background:var(--blue)}
+.term-track i.opt{background:var(--teal)}
+.term-track i.over{background:var(--stop)}
+.cap{position:absolute;top:-12px;bottom:-6px;width:3px;background:var(--gold);transform:translateX(-1px)}
+.cap span{position:absolute;top:-21px;left:50%;transform:translateX(-50%);white-space:nowrap;font-size:12.5px;font-weight:700;background:var(--gold);color:#1E2733;padding:1px 8px;border-radius:99px}
+.term-inner{position:relative}
+.term-scale{position:relative;height:18px;margin-top:5px;font-size:12.5px;font-weight:700;color:var(--muted);font-variant-numeric:tabular-nums}
+.term-scale span{position:absolute;top:0;transform:translateX(-50%);white-space:nowrap}
+.term-scale span:first-child{transform:none}
+.term-scale span:last-child{transform:translateX(-100%)}
+.legend{display:flex;flex-wrap:wrap;gap:16px;font-size:13.5px;font-weight:600;color:var(--muted);margin-top:8px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+
+/* Outline */
+details{border-bottom:1px solid var(--line);padding:10px 0}
+summary{cursor:pointer;font-weight:700;font-size:17px}
+details ul{margin:8px 0 4px;padding-left:22px;font-size:15.5px}
+.flag{border-left:4px solid var(--stop);background:var(--stop-soft);padding:14px 16px;border-radius:0 10px 10px 0;margin-top:22px}
+.flag ul{margin:6px 0 0;padding-left:20px;font-size:15.5px}
+.flag li{margin:6px 0}
+
+/* Checklist */
+.ck-controls{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px 28px;align-items:start;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:22px}
+@media (max-width:760px){.ck-controls{grid-template-columns:minmax(0,1fr)}}
+.ck-controls .ck-l{display:block;font-weight:600;font-size:15px;margin-bottom:6px}
+.ck-controls .seg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.ck-controls .seg button{font-size:14px;padding:7px 10px}
+.ck-progress{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:8px}
+.ck-progress b{font-family:var(--cond);font-size:22px}
+.ck-meter{flex:1 1 220px;height:12px;border-radius:99px;background:var(--panel);border:1px solid var(--line);overflow:hidden}
+.ck-meter i{display:block;height:100%;width:0;background:var(--teal);transition:width .2s}
+.ck-actions button{font:inherit;font-size:14px;font-weight:600;border:2px solid var(--line);background:var(--paper);color:var(--ink);padding:6px 12px;border-radius:8px;cursor:pointer}
+.ck-actions button:hover{border-color:var(--ink)}
+.ck-group{margin-top:26px}
+.ck-group h3{display:flex;align-items:baseline;gap:10px}
+.ck-group h3 small{font-family:var(--body);font-size:14px;font-weight:600;color:var(--muted)}
+.ck-group[hidden],.ck-list li[hidden]{display:none}
+.ck-list{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:8px}
+.ck-item{display:grid;grid-template-columns:24px 1fr;gap:12px;align-items:start;padding:11px 14px;border:1px solid var(--line);border-radius:10px;background:var(--paper);cursor:pointer}
+.ck-item input{accent-color:var(--teal);width:20px;height:20px;margin:2px 0 0;cursor:pointer}
+.ck-item:has(input:checked){background:var(--teal-soft);border-color:var(--teal)}
+.ck-item:has(input:checked) .ck-t{color:var(--muted)}
+.ck-item:has(input:focus-visible){outline:2px solid var(--gold);outline-offset:2px}
+.ck-t{font-size:16px;line-height:1.45}
+.ck-src{display:block;font-size:13px;color:var(--muted);margin-top:2px}
+.ck-key{border-left:4px solid var(--gold)}
+
+/* Footer and credit */
+footer{margin-top:48px;padding:20px 0 40px;border-top:1px solid var(--line);color:var(--muted);font-size:14px;display:flex;justify-content:space-between;align-items:baseline;gap:12px 32px;flex-wrap:wrap}
+footer p{margin:0;max-width:64ch}
+footer .credit{font-weight:600;color:var(--ink);white-space:nowrap}
+@media (max-width:700px){footer .credit{white-space:normal}}
+
+@media print{
+  .nav,.pager,.ck-controls,.ck-actions{display:none!important}
+  .chapters [data-chapter]{min-height:0}
+  .ck-item,.box,.stage,.kpi{break-inside:avoid}
+  body{font-size:12pt}
+}
+</style>
+</head>
+<body>
+
+<nav class="nav" aria-label="Chapters">
+  <div class="nav-top">
+    <div class="nav-inner">
+      <a class="brand" href="#finder">ARC Procurement and Contracting Policy</a>
+      <span class="eff">Effective January 1, 2027</span>
+    </div>
+  </div>
+  <div class="chapter-bar" id="chapter-bar">
+    <div class="nav-inner">
+      <a href="#finder">Approval finder</a>
+      <a href="#calculators">Calculators</a>
+      <a href="#thresholds">Thresholds</a>
+      <a href="#method">Choose a method</a>
+      <a href="#workflows">Workflows</a>
+      <a href="#competition">Competition</a>
+      <a href="#special">Special purchases</a>
+      <a href="#contracts">Contracts</a>
+      <a href="#compliance">Ethics and compliance</a>
+      <a href="#roles">Roles</a>
+      <a href="#outline">Outline</a>
+      <a href="#checklist">Checklist</a>
+    </div>
+  </div>
+</nav>
+
+<main class="wrap">
+
+<header class="hero" id="finder" data-chapter>
+  <div class="bars" aria-hidden="true">
+    <i style="height:100%;background:var(--gold)"></i><i style="height:70%;background:var(--teal)"></i><i style="height:88%;background:var(--blue)"></i><i style="height:55%;background:var(--olive)"></i><i style="height:76%;background:var(--stop)"></i><i style="height:40%;background:var(--gold)"></i>
+  </div>
+  <h1>Procurement and Contracting Policy</h1>
+  <p class="sub">A quick guide to how ARC buys goods, services, technology and capital projects: which competition method the total cost calls for, who approves the process, who signs the contract, and the rules that keep every purchase fair, documented and fundable. Effective January 1, 2027.</p>
+
+  <div class="hero-grid">
+    <div class="summary">
+      <h3>The policy in thirteen points</h3>
+      <ul>
+        <li><strong>Total anticipated cost decides the method.</strong> Count every phase, renewal and option, not just the first order. Never split, stagger or restructure a purchase to land in a lower tier.</li>
+        <li><strong>Up to $5,000 is a micro-purchase.</strong> Compare prices; the Department Director approves; the Procurement Administrator executes any purchase order.</li>
+        <li><strong>$5,000.01 to $25,000 is a small purchase.</strong> Written quotes, three preferred, with efforts documented if fewer. The Chief Officer approves and signs.</li>
+        <li><strong>$25,000.01 to $100,000 is a medium purchase.</strong> A documented competitive process and a written contract reviewed by Legal or Procurement. The CEO signs.</li>
+        <li><strong>Over $100,000 is a major procurement.</strong> A formal sealed IFB or RFP, advertised on ARC’s website and in the legal organ, scored against published criteria. The CEO signs and the Board Chair countersigns.</li>
+        <li><strong>Agreements with state or federal agencies</strong> need the CEO and Board Chair at any amount.</li>
+        <li><strong>Federal funds add 2 C.F.R. Part 200.</strong> ARC’s thresholds are the minimum; where rules differ, the more restrictive one controls.</li>
+        <li><strong>Sole source only in four cases,</strong> justified in writing and approved by the Procurement Administrator before award. Never for convenience or lack of planning.</li>
+        <li><strong>Check SAM.gov before every award, renewal and extension</strong> and file the result.</li>
+        <li><strong>A vendor that helped write the specifications can’t bid.</strong> Awards follow only the published criteria.</li>
+        <li><strong>Every contract is in writing and lasts at most five years</strong> including renewals, unless the CEO approves more in writing.</li>
+        <li><strong>Disclose conflicts in writing to the Chief Legal Officer</strong> and stay out of the decision until a determination is made.</li>
+        <li><strong>Findings escalate</strong> from verbal warning to written warning to a Corrective Action Plan; gross or willful violations skip the ladder.</li>
+      </ul>
+    </div>
+
+    <div class="finder" aria-labelledby="finder-h">
+      <h3 id="finder-h">What does this purchase require?</h3>
+      <p class="hint">Choose the agreement type, enter the total value and tick what applies to see the competition method, approvals and signatures. An agency agreement is a contract, grant or funding agreement with a state or federal agency.</p>
+      <div class="field">
+        <span class="fl" id="ty-lbl">Agreement type</span>
+        <div class="seg even" role="group" aria-labelledby="ty-lbl" id="tySeg">
+          <button type="button" data-v="buy" aria-pressed="true">Goods or services</button>
+          <button type="button" data-v="rev" aria-pressed="false">Revenue contract</button>
+          <button type="button" data-v="agency" aria-pressed="false">Agency agreement</button>
+        </div>
+      </div>
+      <div class="field">
+        <label for="amt" id="amt-lbl">Total anticipated cost, including every phase and renewal</label>
+        <div class="amount"><span>$</span><input id="amt" inputmode="decimal" value="48,000" autocomplete="off"></div>
+      </div>
+      <div class="field">
+        <span class="fl" id="op-lbl">This purchase involves</span>
+        <div class="opts" role="group" aria-labelledby="op-lbl" id="fOpts">
+          <label><input type="checkbox" data-o="fed">Federal funds</label>
+          <label><input type="checkbox" data-o="nonc">No competition</label>
+          <label><input type="checkbox" data-o="coop">Cooperative contract</label>
+          <label><input type="checkbox" data-o="it">IT purchase</label>
+          <label><input type="checkbox" data-o="venue">Venue or meeting space</label>
+          <label><input type="checkbox" data-o="ae">Architect or engineer</label>
+        </div>
+      </div>
+      <div class="tier-tag" id="fTier" aria-live="polite"></div>
+      <ol class="chain" id="chain" aria-live="polite"></ol>
+      <div class="alerts" id="alerts" aria-live="polite"></div>
+    </div>
+  </div>
+</header>
+
+<section id="calculators" data-chapter>
+  <h2>Calculators</h2>
+  <p class="lede">Size a purchase by its full value, check who signs an amendment, and test a contract term against the five-year limit. Results apply the policy’s rules as written; Procurement makes the final determination.</p>
+
+  <div class="calc-tabs" role="tablist" aria-label="Calculators">
+    <button role="tab" id="tab-total" data-c="total" aria-selected="true" aria-controls="c-total">Total anticipated cost</button>
+    <button role="tab" id="tab-amend" data-c="amend" aria-selected="false" aria-controls="c-amend">Amendment signature</button>
+    <button role="tab" id="tab-term" data-c="term" aria-selected="false" aria-controls="c-term">Contract term limit</button>
+  </div>
+
+  <!-- Total anticipated cost -->
+  <div class="calc" id="c-total" role="tabpanel" aria-labelledby="tab-total">
+    <div class="calc-grid">
+      <div class="inputs">
+        <label>First order or initial term<div class="amount"><span>$</span><input id="t-first" inputmode="decimal" value="18,000" autocomplete="off"></div></label>
+        <label>Later phases, add-ons and options<div class="amount"><span>$</span><input id="t-later" inputmode="decimal" value="6,000" autocomplete="off"></div></label>
+        <div class="row2">
+          <label>Renewal periods<input id="t-n" type="number" min="0" max="10" value="2"></label>
+          <label>Value of each<div class="amount"><span>$</span><input id="t-each" inputmode="decimal" value="15,000" autocomplete="off"></div></label>
+        </div>
+      </div>
+      <div class="results">
+        <div class="kpis">
+          <div class="kpi info"><span>Total anticipated cost</span><b id="t-total">—</b><small id="t-total-s">All phases and renewals</small></div>
+          <div class="kpi tier" id="t-k2"><span>Procurement tier</span><b id="t-tier">—</b><small id="t-tier-s"></small></div>
+          <div class="kpi tier" id="t-k3"><span>Contract signature</span><b id="t-sign">—</b><small id="t-sign-s"></small></div>
+        </div>
+        <div class="band" aria-hidden="true">
+          <div class="band-track"><div class="c1">Micro</div><div class="c2">Small</div><div class="c3">Medium</div><div class="c4">Major</div></div>
+          <div class="band-ticks"><span>$0</span><span>$5K</span><span>$25K</span><span><span>$100K</span><span>$500K+</span></span></div>
+          <div class="pin alt" id="t-pin1"><span>First order</span></div>
+          <div class="pin" id="t-pin2"><span>Total</span></div>
+        </div>
+        <div class="alerts" id="t-alerts" aria-live="polite"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Amendment signature -->
+  <div class="calc" id="c-amend" role="tabpanel" aria-labelledby="tab-amend" hidden>
+    <div class="calc-grid">
+      <div class="inputs">
+        <label>Current contract value <span class="opt-l">including earlier amendments</span><div class="amount"><span>$</span><input id="a-cur" inputmode="decimal" value="85,000" autocomplete="off"></div></label>
+        <label>Value of this amendment<div class="amount"><span>$</span><input id="a-add" inputmode="decimal" value="22,000" autocomplete="off"></div></label>
+        <label class="chk"><input type="checkbox" id="a-scope"> Changes the scope, term or risk profile</label>
+        <label class="chk"><input type="checkbox" id="a-fund"> Changes the funding source</label>
+        <label class="chk"><input type="checkbox" id="a-fed"> Paid with federal funds</label>
+      </div>
+      <div class="results">
+        <div class="kpis">
+          <div class="kpi info"><span>New contract value</span><b id="a-new">—</b><small id="a-new-s"></small></div>
+          <div class="kpi tier" id="a-k2"><span>Signature required</span><b id="a-sign">—</b><small id="a-sign-s"></small></div>
+          <div class="kpi" id="a-k3"><span>Threshold check</span><b id="a-cross">—</b><small id="a-cross-s"></small></div>
+        </div>
+        <div class="band" aria-hidden="true">
+          <div class="band-track"><div class="c1">Micro</div><div class="c2">Small</div><div class="c3">Medium</div><div class="c4">Major</div></div>
+          <div class="band-ticks"><span>$0</span><span>$5K</span><span>$25K</span><span><span>$100K</span><span>$500K+</span></span></div>
+          <div class="pin alt" id="a-pin1"><span>Before</span></div>
+          <div class="pin" id="a-pin2"><span>After</span></div>
+        </div>
+        <div class="alerts" id="a-alerts" aria-live="polite"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Contract term -->
+  <div class="calc" id="c-term" role="tabpanel" aria-labelledby="tab-term" hidden>
+    <div class="calc-grid">
+      <div class="inputs">
+        <label>Base term <span class="opt-l">months</span><input id="m-base" type="number" min="1" max="120" value="36"></label>
+        <div class="row2">
+          <label>Renewal options<input id="m-n" type="number" min="0" max="10" value="2"></label>
+          <label>Months each<input id="m-each" type="number" min="1" max="60" value="12"></label>
+        </div>
+        <label class="chk"><input type="checkbox" id="m-it"> Legacy software, ERP or another critical IT system</label>
+      </div>
+      <div class="results">
+        <div class="kpis">
+          <div class="kpi info"><span>Total term with all options</span><b id="m-total">—</b><small id="m-total-s"></small></div>
+          <div class="kpi" id="m-k2"><span>Against the five-year limit</span><b id="m-gap">—</b><small id="m-gap-s"></small></div>
+          <div class="kpi" id="m-k3"><span>What it takes</span><b id="m-need">—</b><small id="m-need-s"></small></div>
+        </div>
+        <div class="termbar" aria-hidden="true">
+          <div class="term-inner"><div class="term-track" id="m-track"></div>
+          <div class="cap" id="m-cap"><span>5-year limit</span></div></div>
+          <div class="term-scale" id="m-scale"></div>
+          <div class="legend"><span><i style="background:var(--blue)"></i>Base term</span><span><i style="background:var(--teal)"></i>Renewal options</span><span><i style="background:var(--stop)"></i>Beyond five years</span></div>
+        </div>
+        <div class="alerts" id="m-alerts" aria-live="polite"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="thresholds" data-chapter>
+  <h2>Dollar thresholds at a glance</h2>
+  <p class="lede">Four tiers set the competition method, the process approval and the contract signature. The bar shows who signs in each range (not drawn to scale).</p>
+
+  <div class="scale" role="img" aria-label="Contract signature by tier: up to $5,000 the Procurement Administrator issues the purchase order; $5,000.01 to $25,000 the Chief Officer; $25,000.01 to $100,000 the CEO; over $100,000 the CEO and Board Chair">
+    <div class="scale-track">
+      <div class="c1">Procurement Administrator<small>Micro-purchase</small></div>
+      <div class="c2">Chief Officer<small>Small purchase</small></div>
+      <div class="c3">CEO<small>Medium purchase</small></div>
+      <div class="c4">CEO + Board Chair<small>Major procurement</small></div>
+    </div>
+    <div class="ticks"><span>$0</span><span>$5,000</span><span>$25,000</span><span><span>$100,000</span><span>and up</span></span></div>
+  </div>
+
+  <div class="markers g4">
+    <div class="marker"><div class="amt">$5,000</div><ul><li>Micro-purchase ceiling; no formal solicitation.</li><li>Department Director approves the process.</li><li>Venue rentals above it need three quotes.</li></ul></div>
+    <div class="marker"><div class="amt">$25,000</div><ul><li>Chief Officer signs contracts up to here.</li><li>Above it: a written contract reviewed by Legal or Procurement, signed by the CEO.</li></ul></div>
+    <div class="marker"><div class="amt">$100,000</div><ul><li>Above it: sealed IFB or RFP, publicly advertised.</li><li>CEO signs; Board Chair countersigns, including modifications that push the total over.</li></ul></div>
+    <div class="marker"><div class="amt">Any amount</div><ul><li>Contracts, grants and funding agreements with state or federal agencies need the CEO and Board Chair.</li></ul></div>
+    <div class="marker"><div class="amt">3 quotes</div><ul><li>Preferred for small purchases, expected for medium ones when practicable.</li><li>Document the outreach whenever fewer come back.</li></ul></div>
+    <div class="marker"><div class="amt">5 years</div><ul><li>Maximum contract term, counting every renewal and extension option.</li><li>Longer needs the CEO’s written approval.</li></ul></div>
+    <div class="marker"><div class="amt">6 years</div><ul><li>Aging and Health Resources keeps financial and service records after final payment, longer if an audit is open.</li></ul></div>
+    <div class="marker"><div class="amt">2 years</div><ul><li>Findings of noncompliance accrue, then reset, from the date of the first notice.</li></ul></div>
+  </div>
+
+  <h3 class="sub-h">Approval and signature matrix</h3>
+  <p class="lede" style="margin-bottom:10px">Section 5.7. If the table and the text of Sections 5.1 to 5.5 differ, the text controls.</p>
+  <div class="tbl-wrap">
+    <table>
+      <colgroup><col style="width:21%"><col style="width:33%"><col style="width:18%"><col style="width:28%"></colgroup>
+      <thead><tr><th>Threshold</th><th>Competition requirement</th><th>Process approval</th><th>Contract signature</th></tr></thead>
+      <tbody>
+        <tr class="c1"><td class="tc"><strong>Up to $5,000</strong><br><span class="no">Micro-purchase</span></td><td>Price comparison or prior knowledge; no formal solicitation</td><td>Department Director</td><td>Procurement Administrator (purchase order), within delegated authority</td></tr>
+        <tr class="c2"><td class="tc"><strong>$5,000.01 to $25,000</strong><br><span class="no">Small purchase</span></td><td>Written quotes, three preferred; documented justification if fewer</td><td>Chief Officer (Division Head)</td><td>Chief Officer (Division Head), delegable in writing</td></tr>
+        <tr class="c3"><td class="tc"><strong>$25,000.01 to $100,000</strong><br><span class="no">Medium purchase</span></td><td>Documented competitive process; written quotes or proposals from multiple vendors</td><td>Chief Officer (Division Head)</td><td>Chief Executive Officer, delegable in writing</td></tr>
+        <tr class="c4"><td class="tc"><strong>Over $100,000</strong><br><span class="no">Major procurement</span></td><td>Formal sealed solicitation (IFB or RFP); public advertisement</td><td>Chief Officer (Division Head)</td><td>Chief Executive Officer and Board Chair</td></tr>
+        <tr><td class="tc" style="--tc:var(--ink)"><strong>Any amount</strong><br><span class="no">State or federal agency agreement</span></td><td>Per funding agency requirements and Section 5.6</td><td>Per applicable threshold</td><td>Chief Executive Officer and Board Chair, regardless of amount</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section id="method" data-chapter>
+  <h2>Choosing a procurement method</h2>
+  <p class="lede">Start with the full value of the need. Two questions place every purchase in one of four tiers; the routes below the tree change how competition is met, not who signs.</p>
+
+  <div class="flow" role="img" aria-label="Decision tree: total anticipated cost over $25,000? If no, over $5,000? No is a micro-purchase, yes is a small purchase. If over $25,000, over $100,000? No is a medium purchase, yes is a major procurement.">
+    <div class="node">Add up the total anticipated cost<small>Every phase, renewal and option. A need may not be split to fit a lower tier.</small></div>
+    <div class="down"></div>
+    <div class="node q">Is the total over $25,000?</div>
+    <div class="branch">
+      <div>
+        <span class="lbl">No</span>
+        <div class="node q">Is it over $5,000?</div>
+        <div class="branch">
+          <div><span class="lbl">No</span><div class="node end c1"><b>Micro-purchase</b><small>Compare prices; Department Director approves</small></div></div>
+          <div><span class="lbl">Yes</span><div class="node end c2"><b>Small purchase</b><small>Written quotes, three preferred; Chief Officer signs</small></div></div>
+        </div>
+      </div>
+      <div>
+        <span class="lbl">Yes</span>
+        <div class="node q">Is it over $100,000?</div>
+        <div class="branch">
+          <div><span class="lbl">No</span><div class="node end c3"><b>Medium purchase</b><small>Documented competition; CEO signs</small></div></div>
+          <div><span class="lbl">Yes</span><div class="node end c4"><b>Major procurement</b><small>Sealed IFB or RFP; CEO and Board Chair sign</small></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <h3 class="sub-h">Routes that change how competition is met</h3>
+  <div class="g3" style="margin-top:12px">
+    <div class="route"><h3>Cooperative contract</h3><p>Buy from a State of Georgia, GSA or other competitively awarded cooperative contract. Procurement confirms the original award met ARC’s standards and carries the required clauses. Signature thresholds still apply.</p><span class="ref">Section 9</span></div>
+    <div class="route"><h3>Non-competitive</h3><p>Only when one of four documented circumstances applies. Needs a written justification, Department Head review and Procurement Administrator approval before award, plus funding-agency approval for federal funds.</p><span class="ref">Section 7</span></div>
+    <div class="route"><h3>State or federal agency</h3><p>Contracts, grants and funding agreements with a state or federal agency follow the funding agency’s rules and need the CEO and Board Chair at any amount.</p><span class="ref">Sections 5.5 and 5.6</span></div>
+  </div>
+  <p class="panel-note">Federal funds in any amount bring the procurement methods and required contract provisions of 2 C.F.R. Part 200 on top of these thresholds. Where requirements differ, the more restrictive one controls (Sections 2.1 and 5.6).</p>
+</section>
+
+<section id="workflows" data-chapter>
+  <h2>Approval workflows</h2>
+  <p class="lede">Each procurement moves left to right in five steps. Steps marked in gold apply only in the situation shown.</p>
+  <div class="tabs" role="tablist" aria-label="Procurement type" id="wfTabs">
+    <button role="tab" class="c1" data-t="micro" aria-selected="true" aria-controls="wf">Micro-purchase</button>
+    <button role="tab" class="c2" data-t="small" aria-selected="false" aria-controls="wf">Small purchase</button>
+    <button role="tab" class="c3" data-t="medium" aria-selected="false" aria-controls="wf">Medium purchase</button>
+    <button role="tab" class="c4" data-t="major" aria-selected="false" aria-controls="wf">Major procurement</button>
+    <button role="tab" data-t="nonc" aria-selected="false" aria-controls="wf" style="--tc:var(--stop)">Non-competitive</button>
+  </div>
+  <div id="wf" role="tabpanel"></div>
+
+  <h3 class="sub-h">Who acts at each tier</h3>
+  <div class="tbl-wrap">
+    <table>
+      <colgroup><col style="width:28%"><col style="width:18%"><col style="width:18%"><col style="width:18%"><col style="width:18%"></colgroup>
+      <thead><tr><th>Role</th><th class="c tb c1">Micro</th><th class="c tb c2">Small</th><th class="c tb c3">Medium</th><th class="c tb c4">Major</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Project or Program Manager</strong></td><td class="c"><span class="pill yes">Certifies</span></td><td class="c"><span class="pill yes">Certifies</span></td><td class="c"><span class="pill yes">Certifies</span></td><td class="c"><span class="pill yes">Certifies</span></td></tr>
+        <tr><td><strong>Department</strong></td><td class="c"><span class="pill yes">Compares prices</span></td><td class="c"><span class="pill yes">Gets quotes</span></td><td class="c"><span class="pill yes">Solicits</span></td><td class="c"><span class="dash">—</span></td></tr>
+        <tr><td><strong>Department Director</strong></td><td class="c"><span class="pill yes">Approves</span></td><td class="c"><span class="dash">—</span></td><td class="c"><span class="dash">—</span></td><td class="c"><span class="dash">—</span></td></tr>
+        <tr><td><strong>Chief Officer</strong></td><td class="c"><span class="dash">—</span></td><td class="c"><span class="pill yes">Approves, signs</span></td><td class="c"><span class="pill yes">Approves</span></td><td class="c"><span class="pill yes">Approves</span></td></tr>
+        <tr><td><strong>Procurement</strong></td><td class="c"><span class="pill yes">SAM.gov, PO</span></td><td class="c"><span class="pill yes">SAM.gov</span></td><td class="c"><span class="pill yes">SAM.gov</span></td><td class="c"><span class="pill yes">IFB or RFP</span></td></tr>
+        <tr><td><strong>Office of Information Technology</strong></td><td class="c"><span class="pill cond">IT purchases</span></td><td class="c"><span class="pill cond">IT purchases</span></td><td class="c"><span class="pill cond">IT purchases</span></td><td class="c"><span class="pill cond">IT purchases</span></td></tr>
+        <tr><td><strong>Legal or Procurement</strong></td><td class="c"><span class="dash">—</span></td><td class="c"><span class="dash">—</span></td><td class="c"><span class="pill yes">Reviews contract</span></td><td class="c"><span class="pill cond">As Legal directs</span></td></tr>
+        <tr><td><strong>Evaluation Committee</strong></td><td class="c"><span class="dash">—</span></td><td class="c"><span class="dash">—</span></td><td class="c"><span class="dash">—</span></td><td class="c"><span class="pill yes">Recommends</span></td></tr>
+        <tr><td><strong>Chief Executive Officer</strong></td><td class="c"><span class="dash">—</span></td><td class="c"><span class="dash">—</span></td><td class="c"><span class="pill yes">Signs</span></td><td class="c"><span class="pill yes">Signs</span></td></tr>
+        <tr><td><strong>Board Chair</strong></td><td class="c"><span class="dash">—</span></td><td class="c"><span class="dash">—</span></td><td class="c"><span class="dash">—</span></td><td class="c"><span class="pill yes">Countersigns</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="panel-note">Gold marks steps that apply only in the situation named. Agreements with a state or federal agency need the CEO and Board Chair at any tier (Section 5.5).</p>
+</section>
+
+<section id="competition" data-chapter>
+  <h2>Competition rules</h2>
+  <p class="lede">ARC conducts every solicitation for maximum open and free competition under 2 C.F.R. Part 200, Subpart D. Before anything is bought, the Project or Program Manager certifies that the requisition fits the grant, funds are authorized and approvals are in place.</p>
+
+  <div class="g3">
+    <div class="box"><h3>No unfair advantage</h3><p>A vendor or consultant that helps develop specifications, requirements, a statement of work or solicitation documents is excluded from bidding on that contract.</p><span class="ref">Section 6.1</span></div>
+    <div class="box"><h3>No splitting</h3><p>Purchases may not be divided, staggered or structured to avoid competition, approval or documentation requirements. The total anticipated cost of the need sets the method.</p><span class="ref">Sections 5 and 6.2</span></div>
+    <div class="box"><h3>Award on stated criteria</h3><p>Sealed bids go to the lowest responsive and responsible bidder; RFPs go to the best value under the published criteria, unless all are rejected in the public interest.</p><span class="ref">Section 6.3</span></div>
+    <div class="box"><h3>Qualifications-based selection</h3><p>Where law bars price as a factor for architectural, engineering or similar services, select on qualifications and negotiate price only with the most qualified firm.</p><span class="ref">Section 6.5</span></div>
+    <div class="box"><h3>Suspension and debarment</h3><p>Before award, renewal or extension, Procurement verifies through SAM.gov that the vendor, and any subcontractor requiring it, is not excluded, and files the result.</p><span class="ref">Section 6.6</span></div>
+    <div class="box"><h3>Protests and disputes</h3><p>ARC keeps written procedures for bid protests and procurement disputes consistent with funding-agency rules, including the Federal Transit Administration’s. Legal advises on resolution.</p><span class="ref">Section 6.7</span></div>
+  </div>
+
+  <h3 class="sub-h">When competition isn’t possible</h3>
+  <p class="lede" style="margin-bottom:14px">A non-competitive award is allowed only in these four circumstances, documented in the procurement file before award.</p>
+  <div class="g4">
+    <div class="case"><b>Single source</b><p>Only one source is reasonably known to be capable of meeting ARC’s requirements.</p></div>
+    <div class="case"><b>Emergency</b><p>A public exigency or emergency won’t permit the delay that competition would involve.</p></div>
+    <div class="case"><b>Funder approval</b><p>The funding agency expressly authorizes the non-competitive procurement in writing.</p></div>
+    <div class="case"><b>Inadequate response</b><p>Competition was solicited and the response was inadequate.</p></div>
+  </div>
+
+  <div class="g2 mt">
+    <div>
+      <h3>Never a reason to skip competition</h3>
+      <div class="no-list stack" style="margin-top:18px;gap:6px">
+        <div><span>Convenience<small>Being easier than a competition doesn’t qualify</small></span></div>
+        <div><span>Lack of planning<small>Time pressure from late planning doesn’t qualify</small></span></div>
+        <div><span>Avoiding competition<small>Sole source can’t be a way around the rules</small></span></div>
+      </div>
+    </div>
+    <div>
+      <h3>Emergency procurement</h3>
+      <ol class="chain" style="margin-top:18px">
+        <li><b>CEO or designee authorizes</b>Limited to the goods or services needed to meet the emergency</li>
+        <li><b>Department documents the basis</b>What the emergency was and why competition couldn’t wait</li>
+        <li><b>Submit for ratification</b>Under the normal approval thresholds, as soon as practicable</li>
+      </ol>
+    </div>
+  </div>
+
+  <p class="panel-note" style="margin-top:22px">Non-competitive awards over $100,000 also need the CEO and Board Chair; with federal funds, any required funding-agency approval comes before award. Disadvantaged Business Enterprises (49 C.F.R. Part 26) and SBA small business concerns get the maximum practicable opportunity to take part in ARC contracts. The Chief Legal Officer serves as DBE Liaison Officer (Section 16).</p>
+</section>
+
+<section id="special" data-chapter>
+  <h2>Special purchases</h2>
+  <p class="lede">These purchases follow the standard thresholds plus the extra steps below.</p>
+
+  <div class="g3">
+    <div class="box"><h3>Cooperative contracts</h3><ul><li>State of Georgia contracts (O.C.G.A. § 50-8-45), found in Team Georgia Marketplace; ask Procurement for access.</li><li>GSA Schedules (40 U.S.C. § 502(c)) and cooperatives such as NASPO ValuePoint and Omnia Partners, where ARC is eligible.</li><li>Procurement confirms competitive award and required clauses, records the contract source and number, and documents that pricing is favorable.</li></ul><span class="ref">Section 9</span></div>
+    <div class="box"><h3>Information technology</h3><ul><li>Coordinate every hardware, software and IT project service purchase with the Office of Information Technology.</li><li>OIT reviews and approves for compatibility and security.</li><li>Free cloud apps and platforms count as software.</li><li>Legacy software, ERP and critical systems may qualify for a term-limit exception.</li></ul><span class="ref">Sections 3.15, 11.7, 12 and 14.4</span></div>
+    <div class="box"><h3>Venues and meeting space</h3><ul><li>Over the micro-purchase threshold: at least three documented quotes.</li><li>Exceptions: the only facility that meets specific needs, or an approved sole-source justification.</li><li>Rentals above a tier’s threshold follow that tier’s competition rules or an approved exception.</li><li>Individual travel lodging falls under the Travel and Reimbursement Policy instead.</li></ul><span class="ref">Section 10</span></div>
+    <div class="box"><h3>Revenue contracts</h3><ul><li>Agreements where ARC earns revenue, fees or sponsorships.</li><li>Need legal and financial review; signed by the Section 5 authority levels based on value, including anticipated revenue.</li><li>A deal whose main purpose is buying goods or services is a procurement and can’t be dressed as a revenue contract.</li></ul><span class="ref">Sections 3.21 and 8</span></div>
+    <div class="box"><h3>Special events</h3><ul><li>Pay for tickets, tables or registration through A/P or under the Travel and Reimbursement Policy.</li><li>Offer extra seats to ARC staff first, then regional partners and member agencies.</li><li>Non-ARC guests need a documented public purpose and prior written approval by the Board Chair or Chief Legal Officer.</li></ul><span class="ref">Section 17</span></div>
+    <div class="box"><h3>Subrecipients</h3><ul><li>A sub-award carries out part of ARC’s funded program; a contract buys goods or services for ARC’s own use.</li><li>Subrecipients keep procurement policies at least as restrictive as law, grant terms and their ARC agreement.</li><li>ARC staff verify subrecipient procurement capacity and compliance before award.</li></ul><span class="ref">Sections 2.2, 3.30 and 3.31</span></div>
+  </div>
+
+  <h3 class="sub-h">Venue evaluation criteria</h3>
+  <div class="yes-list g3" style="gap:8px">
+    <div>Cost and availability</div><div>Location and transportation access</div><div>Capacity and room configurations</div><div>A/V, parking, catering and internet</div><div>Accessibility and ADA compliance</div><div>Cancellation and refund policies</div>
+  </div>
+  <p class="panel-note">Section 10.2. Venue selections also weigh funding restrictions and must promote best value and reasonable cost.</p>
+</section>
+
+<section id="contracts" data-chapter>
+  <h2>Contracts and performance</h2>
+  <p class="lede">Once a vendor is selected, the resulting agreement has to be complete, allowable and managed through closeout.</p>
+
+  <h3>Every written agreement includes</h3>
+  <div class="yes-list g3" style="gap:8px">
+    <div>Scope of work or specifications, with deliverables</div><div>Delivery schedule or timeline</div><div>Contract term</div><div>Pricing and payment terms, with any not-to-exceed amount</div><div>Every clause required by law, the funder and ARC policy</div><div>Signature by the right authority</div>
+  </div>
+  <p class="panel-note" style="margin-bottom:26px">Sections 14.1 and 14.3.</p>
+
+  <div class="g3">
+    <div class="box"><h3>Templates and legal review</h3><ul><li>Start from ARC-approved templates for the funding source whenever practicable.</li><li>Vendor paper or material template changes are reviewed as Legal directs.</li><li>Staff are responsible for knowing and including grant-specific clauses.</li></ul><span class="ref">Sections 14.2 and 14.3</span></div>
+    <div class="box"><h3>Five-year term limit</h3><ul><li>Total term, including all renewals and extensions, may not exceed five years.</li><li>Beyond five years: CEO written approval, or recompete.</li><li>Exceptions for legacy software, ERP and critical IT systems where replacement would be costly or risky.</li></ul><span class="ref">Section 14.4</span></div>
+    <div class="box"><h3>Cost allowability</h3><ul><li>Costs must be allowable, reasonable, necessary and properly approved.</li><li>ARC won’t charge, reimburse or pay costs unallowable under law, grantor terms or policy.</li><li>Departments confirm funding and allowability before starting a procurement.</li></ul><span class="ref">Section 14.5</span></div>
+    <div class="box"><h3>Amendments</h3><ul><li>Need a legitimate business need, available funding and Procurement approval with the department and Legal.</li><li>Material changes to scope, term, value, competition, risk or funding source may need cost analysis or a new procurement.</li><li>Never a way around competition.</li></ul><span class="ref">Section 14.7</span></div>
+    <div class="box"><h3>Vendor performance</h3><ul><li>The Department Director names a Project Manager for each contract.</li><li>Monitor quality, timeliness, cost control and service delivery, and document it in the approved evaluation process.</li><li>Evaluate before any renewal; poor performers may owe a corrective action plan.</li></ul><span class="ref">Section 13</span></div>
+    <div class="box"><h3>Records and closeout</h3><ul><li>Keep approvals, executed agreements, amendments, certifications, performance records, invoices and closeout materials in ARC’s designated systems.</li><li>A legal hold overrides every retention schedule until Legal releases it in writing.</li></ul><span class="ref">Sections 14.8 and 20.2</span></div>
+  </div>
+</section>
+
+<section id="compliance" data-chapter>
+  <h2>Ethics and compliance</h2>
+  <p class="lede">Conflicts are disclosed before they can influence a decision, and repeated noncompliance escalates on a two-year cycle.</p>
+
+  <h3>When a conflict may exist</h3>
+  <div class="pipe" style="--tc:var(--blue)">
+    <div class="stage"><div class="step">Step 1</div><div class="who">Disclose</div><span class="when">As soon as known</span><p>Report the actual or potential conflict in writing to the Chief Legal Officer.</p></div>
+    <div class="arrow" aria-hidden="true">›</div>
+    <div class="stage"><div class="step">Step 2</div><div class="who">Step back</div><span class="when">Until decided</span><p>Take no part in planning, evaluation, award, administration or approval.</p></div>
+    <div class="arrow" aria-hidden="true">›</div>
+    <div class="stage"><div class="step">Step 3</div><div class="who">Determine</div><span class="when">Chief Legal Officer</span><p>Decides whether an actual conflict exists. For the CEO or a commissioner, the Board Chair decides.</p></div>
+    <div class="arrow" aria-hidden="true">›</div>
+    <div class="stage"><div class="step">Step 4</div><div class="who">Recuse or mitigate</div><span class="when">As directed</span><p>Follow the recusal or mitigation set by the determination and file the record.</p></div>
+  </div>
+
+  <div class="g3 mt">
+    <div class="box"><h3>Who counts as a relative</h3><p>Spouse, parent, sibling or child, including half and step relations, plus a partner or significant other in the same household.</p><span class="ref">Section 18.5</span></div>
+    <div class="box"><h3>Federally funded contracts</h3><p>No employee, commissioner or agent may help select, award or administer one if they, a relative, or an employer or prospective employer has an interest in the firm.</p><span class="ref">Section 18.6</span></div>
+    <div class="box"><h3>Unusual gains</h3><p>Bribes, product bonuses, special fringe benefits, unusual price breaks and other windfalls are prohibited. Promotional plans need advance written approval by the CEO and Chief Legal Officer.</p><span class="ref">Section 18.3</span></div>
+  </div>
+
+  <h3 class="sub-h">Enforcement ladder</h3>
+  <div class="ladder">
+    <div class="step"><b>1st finding</b>Procurement Administrator notifies the direct supervisor, who gives a verbal warning followed by written documentation</div>
+    <div class="step"><b>2nd finding</b>Written warning to the employee file; supervisor, Department Director and cognizant Chief Officer notified</div>
+    <div class="step"><b>3rd finding</b>Corrective Action Plan built with Legal, HR, the employee, supervisor and Department Director or Chief Officer</div>
+  </div>
+  <p class="panel-note">Findings count per finding, per policy, and reset two years after the first notice. Three or more across policies escalate discipline.</p>
+
+  <div class="g3 mt">
+    <div class="box"><h3>Corrective Action Plan</h3><ul><li>The problem and its root cause</li><li>Who is accountable for results</li><li>Simple, measurable solutions, each with an owner</li><li>Achievable deadlines</li><li>Progress monitoring</li></ul><span class="ref">Section 19.3</span></div>
+    <div class="box"><h3>Gross or willful violations</h3><ul><li>ARC may skip the ladder and act immediately, up to termination.</li><li>Procurement, P-Card or signature authority can be suspended pending review.</li><li>Contractors and subrecipients face termination, suspension, debarment or referral.</li></ul><span class="ref">Section 19.5</span></div>
+    <div class="box"><h3>Micro-purchase reviews</h3><ul><li>Procurement and Finance periodically review micro-purchases.</li><li>They check IT, HR and Legal approvals, POs in the ERP and fit for micro-purchase processing.</li><li>They look for split purchases; misuse can cost purchasing privileges.</li></ul><span class="ref">Section 15</span></div>
+  </div>
+</section>
+
+<section id="roles" data-chapter>
+  <h2>Roles and responsibilities</h2>
+  <p class="lede">Authority flows from the Board through written delegations; staff act only within those limits.</p>
+  <div class="tbl-wrap">
+    <table>
+      <thead><tr><th>Role</th><th>Core responsibilities</th><th>Approves or signs</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Board of Commissioners</strong></td><td>Retains ultimate oversight; delegates procurement and signature authority by resolution, bylaws or other formal action</td><td>Delegations</td></tr>
+        <tr><td><strong>Board Chair</strong></td><td>Countersigns major contracts and agency agreements; decides conflicts involving the CEO or a commissioner</td><td>Over $100,000; agency agreements</td></tr>
+        <tr><td><strong>Chief Executive Officer</strong></td><td>Implements and enforces the policy; approves procedures; delegates in writing; authorizes emergency procurements and terms beyond five years</td><td>Over $25,000</td></tr>
+        <tr><td><strong>Chief Legal Officer</strong></td><td>Interprets the policy; advises on contracts, protests and exceptions; determines conflicts; serves as DBE Liaison Officer; designates the Procurement Administrator</td><td>Conflict determinations</td></tr>
+        <tr><td><strong>Procurement Administrator</strong></td><td>Runs day-to-day procurement: methods, solicitations, evaluations, SAM.gov checks, records, staff training and the file of written delegations</td><td>Purchase orders; non-competitive approvals</td></tr>
+        <tr><td><strong>Finance Department</strong></td><td>Confirms budget, funding-source rules, payment controls and accounting treatment; joins micro-purchase reviews</td><td>Financial review</td></tr>
+        <tr><td><strong>Chief Officer (Division Head)</strong></td><td>Approves the procurement process above $5,000; verifies budget; promotes planning and competition</td><td>Process over $5,000; contracts to $25,000</td></tr>
+        <tr><td><strong>Department Director</strong></td><td>Approves micro-purchases; names a Project Manager for each contract</td><td>Process up to $5,000</td></tr>
+        <tr><td><strong>Project or Program Manager</strong></td><td>Certifies each requisition against grant rules and funding; monitors and documents vendor performance day to day</td><td>Requisition certification</td></tr>
+        <tr><td><strong>Office of Information Technology</strong></td><td>Reviews IT purchases for technical compatibility and security</td><td>IT purchases</td></tr>
+        <tr><td><strong>Evaluation Committee</strong></td><td>Scores bids and proposals against published criteria and recommends award</td><td>Award recommendation</td></tr>
+        <tr><td><strong>All employees</strong></td><td>Follow the policy, use sound business judgment, seek best value and avoid even the appearance of impropriety</td><td>—</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section id="outline" data-chapter>
+  <h2>Policy outline</h2>
+  <p class="lede">Section map of the source document, with the key point of each.</p>
+  <details><summary>1–3 Introduction, Scope and Definitions</summary><ul><li>1.1 Purpose: transparency, fairness and best value for every ARC acquisition</li><li>2.1 More restrictive requirement controls when rules overlap</li><li>2.2–2.4 Covers all departments, suppliers, contractors and subrecipients, and every stage from planning to contract management</li><li>3 Definitions: micro-purchase, sole source, solicitation, sub-award, subrecipient, revenue contract, supplies ($5,000 computing-device rule) and more</li></ul></details>
+  <details><summary>4–5 Authority and Thresholds</summary><ul><li>4.1 Board oversight and delegated authority; 4.2 staff administration</li><li>5.1–5.4 Micro, small, medium and major tiers with competition, approval and signature</li><li>5.5 State and federal agency agreements; 5.6 federal and restricted funds; 5.7 summary table</li></ul></details>
+  <details><summary>6–7 Competition and Non-Competitive Procurement</summary><ul><li>6.1–6.7 Unfair advantage, splitting, award criteria, conflicts, qualifications-based selection, SAM.gov, protests</li><li>7 Four permitted circumstances, written justification and emergency ratification</li></ul></details>
+  <details><summary>8–10 Revenue, Cooperative and Venue Purchases</summary><ul><li>8 Revenue contracts: legal and financial review, signature by value</li><li>9 State of Georgia contracts, GSA Schedules, cooperatives and due diligence</li><li>10 Venue rentals: three quotes above micro-purchase, six evaluation criteria</li></ul></details>
+  <details><summary>11–15 Roles, IT, Performance, Contracts and Reviews</summary><ul><li>11 CEO, Procurement Administrator, Chief Legal Officer, Finance, Department Heads, employees, OIT</li><li>12 IT purchases coordinated with OIT</li><li>13 Vendor performance monitoring by a designated Project Manager</li><li>14 Written agreements, templates, five-year term, allowability, amendments, records</li><li>15 Periodic micro-purchase reviews</li></ul></details>
+  <details><summary>16–21 DBE, Events, Conflicts, Enforcement, Retention</summary><ul><li>16 DBE and small business participation</li><li>17 Special event tickets and guests</li><li>18 Conflict of interest, relatives, disclosure and recusal</li><li>19 Findings ladder, Corrective Action Plans, gross violations</li><li>20 Interim records retention, legal holds, program schedules; 21 revision history</li></ul></details>
+
+  <div class="flag">
+    <h3>Items worth clarifying in the next revision</h3>
+    <ul>
+      <li><strong>Broken cross-references.</strong> Section 6.4 sends conflict disclosures to Section 19 (Enforcement) instead of Section 18. Section 19.5 cites Sections 20.2–20.4 for the findings ladder, which is 19.2–19.4. Section 20.1 calls itself “Section 21.”</li>
+      <li><strong>Two definitions of “Agreement.”</strong> Sections 3.1 and 3.2 both define it; 3.2 (a written revision to a solicitation) appears meant to be “Amendment” or “Addendum.”</li>
+      <li><strong>Revenue contracts of $5,000 or less</strong> have no signature authority: Section 8 points to Sections 5.2 through 5.5, which start at $5,000.01.</li>
+      <li><strong>Amendment sizing is unclear below $100,000.</strong> Sections 5.2 and 5.3 don’t say whether an amendment is measured by its own value or the new contract total; Section 5.4 uses the total. The calculator applies the stricter total-value reading.</li>
+      <li><strong>Approver titles overlap.</strong> “Department Director,” “Department Head,” “Division Head” and “Chief Officer” are used interchangeably (Sections 5.1, 5.2, 7 and 11.5), so the micro-purchase approver is ambiguous. The Evaluation Committee that recommends major awards isn’t defined or listed in Section 11.</li>
+      <li><strong>Venue quotes are stricter than the tier.</strong> Section 10.1 requires three quotes above the micro-purchase threshold, while Section 5.2 only prefers three for the same range; the threshold also appears as an example (“e.g., $5,000”).</li>
+      <li><strong>Pasted web artifacts in Section 9.</strong> Sections 9.3–9.6 contain merged URLs and citation fragments (“Federal Schedules+1,” “GSA+2”), and 9.6 ends mid-sentence.</li>
+      <li><strong>Outdated and mismatched references.</strong> Section 20.11 cites the 1988 “Common Rule,” since replaced by 2 C.F.R. Part 200, and 20.8.1 cites 2 C.F.R. 200.333, now 200.334. The ethics policy is named two ways (Sections 6.4 and 8), the travel policy two ways (Sections 10 and 17.1), and the revision history still reads “[Effective Date]” under the old “Purchasing and Procurement Policy” name.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="checklist" data-chapter>
+  <h2>Procurement checklist</h2>
+  <p class="lede">Every step that decides whether a purchase is compliant, in the order you need it. Pick the tier and what the purchase involves to see only the items that apply. Items with a gold edge carry the biggest consequences, such as an unallowable cost, a voided award or a finding.</p>
+
+  <div class="ck-controls">
+    <div>
+      <span class="ck-l" id="ck-a-l">Total anticipated cost</span>
+      <div class="seg" role="group" aria-labelledby="ck-a-l" id="ck-aSeg">
+        <button type="button" data-v="micro" aria-pressed="false">Up to $5,000</button>
+        <button type="button" data-v="small" aria-pressed="true">$5,000.01 to $25,000</button>
+        <button type="button" data-v="medium" aria-pressed="false">$25,000.01 to $100,000</button>
+        <button type="button" data-v="major" aria-pressed="false">Over $100,000</button>
+      </div>
+    </div>
+    <div>
+      <span class="ck-l" id="ck-o-l">This purchase involves</span>
+      <div class="opts" role="group" aria-labelledby="ck-o-l" id="ck-opts">
+        <label><input type="checkbox" data-o="fed">Federal funds</label>
+        <label><input type="checkbox" data-o="nonc">No competition</label>
+        <label><input type="checkbox" data-o="coop">A cooperative contract</label>
+        <label><input type="checkbox" data-o="it">IT purchase</label>
+        <label><input type="checkbox" data-o="amend">An amendment or renewal</label>
+        <label><input type="checkbox" data-o="appr">I approve or sign</label>
+      </div>
+    </div>
+  </div>
+
+  <div class="ck-progress" aria-live="polite">
+    <b id="ck-count">0 of 0 done</b>
+    <div class="ck-meter" aria-hidden="true"><i id="ck-bar"></i></div>
+    <div class="ck-actions"><button type="button" id="ck-reset">Clear checks</button></div>
+  </div>
+
+  <div id="ck-groups"></div>
+  <p class="panel-note" style="margin-top:22px">Checks are saved in this browser only. To print, use the artifact’s Export to PDF. Section numbers refer to the Procurement and Contracting Policy effective January 1, 2027; grant and funding-agency rules apply where they are stricter.</p>
+</section>
+
+<footer>
+  <p>Summary of the ARC Procurement and Contracting Policy, effective January 1, 2027. The policy document controls in any conflict with this guide. Calculator results are estimates.</p>
+  <span class="credit">Dashboard design, development &amp; analysis by Damon Smith</span>
+</footer>
+</main>
+
+<script>
+(function(){
+const $ = id => document.getElementById(id);
+const num = s => { const v = parseFloat(String(s).replace(/[^0-9.\-]/g,"")); return isNaN(v) ? 0 : v; };
+const fmt = n => { const cents = Math.round(n*100)%100 !== 0; return n.toLocaleString("en-US",{style:"currency",currency:"USD",minimumFractionDigits:cents?2:0,maximumFractionDigits:2}); };
+const LINES = [5000,25000,100000];
+const tierOf = v => v <= 5000 ? 0 : v <= 25000 ? 1 : v <= 100000 ? 2 : 3;
+const TIERS = [
+  {name:"Micro-purchase", short:"Micro", range:"Up to $5,000", approve:"Department Director", sign:"Procurement Administrator", signS:"Executes the purchase order", comp:"compare prices; no formal solicitation"},
+  {name:"Small purchase", short:"Small", range:"$5,000.01 to $25,000", approve:"Chief Officer", sign:"Chief Officer", signS:"Division Head; delegable in writing", comp:"written quotes, three preferred, attached to the request"},
+  {name:"Medium purchase", short:"Medium", range:"$25,000.01 to $100,000", approve:"Chief Officer", sign:"CEO", signS:"Delegable in writing", comp:"a documented competitive process with written quotes or proposals from multiple vendors"},
+  {name:"Major procurement", short:"Major", range:"Over $100,000", approve:"Chief Officer", sign:"CEO + Board Chair", signS:"Board Chair countersigns", comp:"a formal sealed IFB or RFP, publicly advertised"}
+];
+const setTier = (el,t) => { el.classList.remove("c1","c2","c3","c4"); if(t>=0) el.classList.add("c"+(t+1)); };
+const nearLine = v => LINES.find(L => v > L*0.9 && v <= L);
+const alertHTML = list => list.map(n=>`<div class="alert ${n[0]}">${n[1]}</div>`).join("");
+const moneyBlur = el => el.addEventListener("blur",()=>{ const v=num(el.value); el.value = el.value.trim()==="" ? "" : v.toLocaleString("en-US",{maximumFractionDigits:2}); });
+
+/* ---------- Approval finder ---------- */
+let ftype = "buy";
+const amt = $("amt"), chain = $("chain"), alerts = $("alerts"), ftier = $("fTier");
+const fo = {};
+document.querySelectorAll("#fOpts input").forEach(cb=>{ fo[cb.dataset.o]=cb; cb.addEventListener("change",renderFinder); });
+const LABELS = {buy:"Total anticipated cost, including every phase and renewal", rev:"Contract value, including anticipated revenue", agency:"Agreement value"};
+const ALLOWED = {buy:["fed","nonc","coop","it","venue","ae"], rev:["fed","nonc"], agency:[]};
+
+function renderFinder(){
+  const v = Math.max(0, num(amt.value)), t = tierOf(v), T = TIERS[t];
+  Object.keys(fo).forEach(k=>{ const ok = ALLOWED[ftype].includes(k); fo[k].disabled = !ok; fo[k].parentElement.setAttribute("aria-disabled", ok?"false":"true"); });
+  const on = k => fo[k].checked && !fo[k].disabled;
+  $("amt-lbl").textContent = LABELS[ftype];
+  $("op-lbl").textContent = ftype==="buy" ? "This purchase involves" : "This agreement involves";
+  const S = [], N = [];
+  const add = (who,what,extra) => S.push([who,what,!!extra]);
+
+  if(ftype==="agency"){
+    ftier.className = "tier-tag"; ftier.style.borderLeftColor = "var(--ink)";
+    ftier.innerHTML = `<b>State or federal agency agreement</b><span>CEO and Board Chair at any amount</span>`;
+    add(T.approve, "Approves the process at the applicable threshold ("+T.range.toLowerCase()+")");
+    add("Funding agency rules", "Competition and terms follow the agency’s requirements and Section 5.6");
+    add("Chief Executive Officer", "Executes the contract, grant or funding agreement");
+    add("Board Chair", "Countersigns regardless of amount, under the Bylaws and O.C.G.A. § 50-8-35", 1);
+    N.push(["","Applies to contracts, grants and funding agreements with state or federal agencies (Section 5.5)."]);
+  } else {
+    ftier.style.borderLeftColor = ""; ftier.className = "tier-tag"; setTier(ftier,t);
+    ftier.innerHTML = ftype==="rev"
+      ? `<b>Revenue contract</b><span>${t===0 ? "Up to $5,000: no signature level set" : "Signed at the "+T.short.toLowerCase()+" purchase level ("+T.range+")"}</span>`
+      : `<b>${T.name}</b><span>${T.range}</span>`;
+  }
+
+  if(ftype==="rev"){
+    add("Requesting department", "Gives Procurement, Finance and Legal the information they need to review the arrangement");
+    add("Legal and Finance", "Legal and financial review of the revenue contract");
+    if(on("nonc")) add("Requesting department", "Documents the exception to competition and gets it approved before execution", 1);
+    else add("Department and Procurement", "Competitive process scaled to the opportunity’s nature, value and complexity, when competition is appropriate");
+    if(t===0) add("Signature authority", "Not set for $5,000 or less: Section 8 cites only Sections 5.2 to 5.5. Confirm with Legal", 1);
+    else if(t===1) add("Chief Officer", "Signs; may delegate in writing");
+    else if(t===2) add("Chief Executive Officer", "Signs; may delegate in writing");
+    else add("CEO and Board Chair", "CEO executes; Board Chair countersigns");
+    N.push(["","Revenue is accounted for and deposited under ARC financial policies. A deal whose main purpose is buying goods or services is a procurement, not a revenue contract (Section 8)."]);
+    if(on("fed")) N.push(["","Program income and revenue from assets bought with federal funds are also subject to federal requirements (Section 8)."]);
+  }
+
+  if(ftype==="buy"){
+    add("Project or Program Manager", "Certifies the requisition fits the grant, funds are authorized and approvals are in place");
+    const venue = on("venue");
+    if(on("nonc") && t>0){
+      add("Requesting department", "Written justification citing one of the four circumstances, documented before award", 1);
+      add("Department Head or designee", "Reviews the justification", 1);
+      add("Procurement Administrator", "Approves the non-competitive procurement", 1);
+      if(on("fed")) add("Funding agency", "Any required approval, obtained before award", 1);
+    } else if(on("coop")){
+      add("Procurement", "Confirms the cooperative contract was competitively awarded, carries required clauses and has favorable pricing; records its source and number", 1);
+    } else if(t===0){
+      add("Department", "Compares prices online, by phone or from prior knowledge; no formal solicitation");
+    } else if(t===1){
+      add("Department", venue ? "At least three written quotes, documented, as the venue rule requires" : "Written quotes from at least three vendors when practical, attached to the request; efforts documented if fewer");
+    } else if(t===2){
+      add("Department or Procurement", "Documented competition: specifications or a statement of work, and written quotes or proposals from "+(venue?"at least three":"multiple")+" vendors");
+    } else {
+      add("Procurement", "Formal sealed IFB or RFP, advertised on ARC’s website and in the legal organ");
+      add("Evaluation Committee", "Scores against pre-published criteria and recommends award");
+    }
+    add(t===0 ? "Department Director" : "Chief Officer (Division Head)", "Approves the procurement process");
+    if(on("it")) add("Office of Information Technology", "Reviews and approves for compatibility and security", 1);
+    if(t>=2) add("Legal or Procurement", "Reviews the written contract for required terms");
+    add("Procurement", "Verifies in SAM.gov that the vendor isn’t suspended or debarred, and files the result");
+    if(t===0) add("Procurement Administrator", "Executes any purchase order, within delegated authority");
+    else if(t===1) add("Chief Officer", "Signs the contract or agreement; may delegate in writing");
+    else if(t===2) add("Chief Executive Officer", "Signs; may delegate in writing");
+    else add("CEO and Board Chair", "CEO executes; Board Chair countersigns");
+
+    if(on("nonc") && t===0) N.push(["","Micro-purchases need no formal solicitation, so no sole-source justification is required; prices still have to be reasonable (Section 5.1)."]);
+    if(on("nonc") && t>0) N.push(["stop","Never for convenience, lack of planning or avoiding competition (Section 7)."]);
+    if(on("coop")) N.push(["","Cooperative contracts still follow the signature thresholds in Section 5 (Section 9)."]);
+    if(on("ae")) N.push(["","Where law bars price as a selection factor, select on qualifications and negotiate price only with the most qualified firm (Section 6.5)."]);
+    if(venue && t>0) N.push(["","Venue quotes are evaluated on cost, location, capacity, amenities, ADA accessibility and cancellation terms (Section 10.2)."]);
+    if(t===2) N.push(["","If later changes push the total over $100,000, Chief Officer approval and CEO and Board Chair signatures apply (Section 5.4)."]);
+  }
+
+  if(ftype!=="agency" && on("fed")) N.push(["","Federal funds: 2 C.F.R. Part 200 methods and required contract provisions apply in addition; the more restrictive requirement controls (Section 5.6)."]);
+  const L = nearLine(v);
+  if(ftype!=="agency" && L) N.push(["stop",`Within 10% of the ${fmt(L)} line. Make sure the total counts every phase, renewal and option; splitting a need is prohibited (Sections 5 and 6.2).`]);
+
+  chain.innerHTML = S.map(s=>`<li class="${s[2]?"added":""}"><b>${s[0]}</b>${s[1]}</li>`).join("");
+  alerts.innerHTML = alertHTML(N);
+}
+document.querySelectorAll("#tySeg button").forEach(b=>b.addEventListener("click",()=>{
+  ftype=b.dataset.v;
+  document.querySelectorAll("#tySeg button").forEach(x=>x.setAttribute("aria-pressed", x===b ? "true":"false"));
+  renderFinder();
+}));
+amt.addEventListener("input",renderFinder); moneyBlur(amt);
+renderFinder();
+
+/* ---------- Workflows ---------- */
+const PM = ["Project or Program Manager","Always","Certifies the requisition: grant rules met, funds authorized, approvals in place"];
+const WF = {
+  micro:{c:"c1", s:[PM,
+    ["Department","Always","Confirms the total is $5,000 or less with nothing split off, and compares prices"],
+    ["Department Director","Always","Approves the procurement process"],
+    ["Procurement","Before award","Checks SAM.gov; routes IT purchases to OIT"],
+    ["Procurement Administrator","If a PO is issued","Executes the purchase order within delegated authority",1]],
+    n:"Micro-purchases may use a P-Card or direct purchase under the Payment Policy. Agreements and contracts still go through the ERP with a PO (Section 15.2)."},
+  small:{c:"c2", s:[PM,
+    ["Department","Always","Gets written quotes from at least three vendors when practical; documents efforts if fewer"],
+    ["Chief Officer","Always","Approves the procurement process"],
+    ["Procurement","Before award","Confirms price reasonableness and checks SAM.gov; routes IT purchases to OIT"],
+    ["Chief Officer","Always","Signs the contract or agreement; may delegate in writing"]],
+    n:"Procurement helps identify qualified vendors as needed. IT purchases add an OIT review at every tier."},
+  medium:{c:"c3", s:[PM,
+    ["Department or Procurement","Always","Solicits written quotes or proposals with specifications or a statement of work"],
+    ["Chief Officer","Always","Approves the procurement process"],
+    ["Legal or Procurement","Before award","Reviews the written contract for required terms; Procurement checks SAM.gov"],
+    ["Chief Executive Officer","Always","Signs; may delegate in writing"]],
+    n:"Purchases in this range must be executed with a written contract or purchase agreement (Section 5.3)."},
+  major:{c:"c4", s:[PM,
+    ["Chief Officer","Always","Approves the procurement process, including changes that push the total over $100,000"],
+    ["Procurement","Always","Issues a sealed IFB or RFP, advertised on ARC’s website and in the legal organ"],
+    ["Evaluation Committee","Always","Scores against pre-published criteria and recommends award; Procurement checks SAM.gov"],
+    ["CEO and Board Chair","Always","CEO executes; Board Chair countersigns under the Bylaws"]],
+    n:"Award goes to the lowest responsive, responsible bidder (IFB) or the best-value proposer (RFP), unless all are rejected in the public interest (Section 6.3)."},
+  nonc:{c:"", s:[
+    ["Requesting department","Always","Writes the justification citing one of the four circumstances, before award"],
+    ["Department Head","Always","Reviews the justification, or a designee does"],
+    ["Procurement Administrator","Always","Approves the non-competitive procurement"],
+    ["Funding agency","Federal funds","Gives any required approval before award",1],
+    ["Signature authority","By threshold","Signs at the tier’s level; over $100,000 the CEO and Board Chair",1]],
+    n:"In an emergency the CEO or designee may authorize only what the emergency requires; the department documents the basis and submits it for ratification as soon as practicable (Section 7)."}
+};
+const wf = $("wf");
+function showWF(k){
+  const d = WF[k];
+  wf.innerHTML = `<div class="pipe ${d.c}" ${d.c?"":'style="--tc:var(--stop)"'}>${d.s.map((s,i)=>`${i?'<div class="arrow" aria-hidden="true">›</div>':''}<div class="stage"><div class="step">Step ${i+1}</div><div class="who">${s[0]}</div><span class="when ${s[3]?"c":""}">${s[1]}</span><p>${s[2]}</p></div>`).join("")}</div><p class="panel-note">${d.n}</p>`;
+}
+document.querySelectorAll("#wfTabs button").forEach(b=>b.addEventListener("click",()=>{
+  document.querySelectorAll("#wfTabs button").forEach(x=>x.setAttribute("aria-selected", x===b ? "true":"false"));
+  showWF(b.dataset.t);
+}));
+showWF("micro");
+
+/* ---------- Calculators ---------- */
+document.querySelectorAll(".calc-tabs button").forEach(b=>b.addEventListener("click",()=>{
+  document.querySelectorAll(".calc-tabs button").forEach(x=>x.setAttribute("aria-selected", x===b ? "true":"false"));
+  document.querySelectorAll(".calc").forEach(c=>c.hidden = c.id!=="c-"+b.dataset.c);
+}));
+const SEG = [[0,5000],[5000,25000],[25000,100000],[100000,500000]];
+const pos = v => { v=Math.max(0,v); for(let i=0;i<4;i++){ const [lo,hi]=SEG[i]; if(v<=hi||i===3) return Math.min(100, 25*i + 25*Math.min(1,(v-lo)/(hi-lo))); } return 100; };
+function placePins(p1el,p2el,v1,v2){
+  const a = pos(v1), b = pos(v2);
+  const lab = (el,p,side) => { const s=el.querySelector("span"); s.style.left=""; s.style.right=""; s.style.transform="";
+    if(side==="l" || p>90){ s.style.left="auto"; s.style.right="3px"; s.style.transform="none"; }
+    else if(side==="r" || p<10){ s.style.left="3px"; s.style.transform="none"; } };
+  p2el.style.left = b+"%";
+  const same = Math.abs(a-b) < 0.3;
+  p1el.hidden = same;
+  p1el.style.left = a+"%";
+  if(!same && Math.abs(a-b) < 16){ lab(p1el,a,a<b?"l":"r"); lab(p2el,b,a<b?"r":"l"); }
+  else { lab(p1el,a); lab(p2el,b); }
+}
+
+// Total anticipated cost
+const tIn = ["t-first","t-later","t-n","t-each"].map($);
+function calcTotal(){
+  const first=Math.max(0,num(tIn[0].value)), later=Math.max(0,num(tIn[1].value)), n=Math.max(0,Math.floor(num(tIn[2].value))), each=Math.max(0,num(tIn[3].value));
+  const total = first + later + n*each, t = tierOf(total), f = tierOf(first), T = TIERS[t];
+  $("t-total").textContent = fmt(total);
+  $("t-total-s").textContent = n ? `Includes ${n} renewal${n>1?"s":""} at ${fmt(each)}` : "All phases and options";
+  $("t-tier").textContent = T.name; $("t-tier-s").textContent = T.range;
+  $("t-sign").textContent = T.sign; $("t-sign-s").textContent = T.signS;
+  setTier($("t-k2"),t); setTier($("t-k3"),t);
+  placePins($("t-pin1"),$("t-pin2"),first,total);
+  const N = [];
+  if(f < t) N.push(["stop",`On the first order alone this looks like a ${TIERS[f].name.toLowerCase()}. The total makes it a ${T.name.toLowerCase()}, so use that method; splitting a need is prohibited (Sections 5 and 6.2).`]);
+  N.push(["ok",`${T.name}: ${T.comp}. ${T.approve} approves the process.`]);
+  if(n>0) N.push(["",`Before each renewal is exercised, re-verify SAM.gov and evaluate the vendor’s performance (Sections 6.6 and 13).`]);
+  const L = nearLine(total); if(L) N.push(["",`The total is within 10% of the ${fmt(L)} line. Check for phases or options not yet counted.`]);
+  $("t-alerts").innerHTML = alertHTML(N);
+}
+tIn.forEach(el=>el.addEventListener("input",calcTotal)); [tIn[0],tIn[1],tIn[3]].forEach(moneyBlur);
+calcTotal();
+
+// Amendment signature
+const aIn = ["a-cur","a-add","a-scope","a-fund","a-fed"].map($);
+function calcAmend(){
+  const cur=Math.max(0,num(aIn[0].value)), add=num(aIn[1].value), nv=Math.max(0,cur+add);
+  const b=tierOf(cur), a=tierOf(nv), T=TIERS[a];
+  $("a-new").textContent = fmt(nv);
+  $("a-new-s").textContent = (add>=0?"Up ":"Down ")+fmt(Math.abs(add));
+  $("a-sign").textContent = T.sign; $("a-sign-s").textContent = "Sized by the new total";
+  setTier($("a-k2"),a);
+  const k3=$("a-k3"); k3.classList.remove("ok","warn","bad");
+  if(a>b){ $("a-cross").textContent = "Crosses "+fmt(LINES[a-1]); $("a-cross-s").textContent = `${TIERS[b].short} to ${TIERS[a].short}`; k3.classList.add(a===3?"bad":"warn"); }
+  else if(a<b){ $("a-cross").textContent = "Drops a tier"; $("a-cross-s").textContent = `${TIERS[b].short} to ${TIERS[a].short}`; k3.classList.add("ok"); }
+  else { $("a-cross").textContent = "Same tier"; $("a-cross-s").textContent = `Stays ${TIERS[a].short.toLowerCase()}`; k3.classList.add("ok"); }
+  placePins($("a-pin1"),$("a-pin2"),cur,nv);
+  const N=[];
+  if(b<3 && a===3) N.push(["stop","This amendment takes the total over $100,000: it needs Chief Officer approval and CEO and Board Chair signatures, and the original competition may not support a contract this size (Sections 5.4 and 14.7)."]);
+  else if(a>b) N.push(["stop",`The total moves into the ${T.name.toLowerCase()} tier. Confirm the original competition still supports the larger contract; amendments can’t be used to get around competition (Section 14.7).`]);
+  if(aIn[2].checked || aIn[3].checked) N.push(["","A material change to scope, term, value, risk or funding source may need cost or price analysis, funding approval, legal review or a new procurement (Section 14.7)."]);
+  if(aIn[4].checked) N.push(["","Federal funds: 2 C.F.R. Part 200 also applies, including any required cost or price analysis; the stricter rule controls (Section 5.6)."]);
+  N.push(["","Procurement approves every amendment with the requesting department and Legal. Sections 5.2 and 5.3 don’t say whether an amendment is sized by its own value or the new total; this check uses the new total, the stricter reading."]);
+  $("a-alerts").innerHTML = alertHTML(N);
+}
+aIn.forEach(el=>el.addEventListener(el.type==="checkbox"?"change":"input",calcAmend)); [aIn[0],aIn[1]].forEach(moneyBlur);
+calcAmend();
+
+// Contract term
+const mIn = ["m-base","m-n","m-each","m-it"].map($);
+const term = m => { m=Math.round(m); const y=Math.floor(m/12), r=m%12; if(!y) return r+" mo"; return y+(y>1?" yrs":" yr")+(r?" "+r+" mo":""); };
+function calcTerm(){
+  const base=Math.max(0,Math.floor(num(mIn[0].value))), n=Math.max(0,Math.min(10,Math.floor(num(mIn[1].value)))), each=Math.max(0,Math.floor(num(mIn[2].value))), it=mIn[3].checked;
+  const total = base + n*each, over = total > 60;
+  $("m-total").textContent = term(total);
+  $("m-total-s").textContent = n ? `${term(base)} base + ${n} × ${term(each)}` : "No renewal options";
+  const k2=$("m-k2"), k3=$("m-k3"); [k2,k3].forEach(k=>k.classList.remove("ok","warn","bad"));
+  if(!over){ $("m-gap").textContent = total===60 ? "At the limit" : term(60-total)+" to spare"; $("m-gap-s").textContent = "Five years, counting every option"; k2.classList.add("ok");
+    $("m-need").textContent = "No extra approval"; $("m-need-s").textContent = "Renew only after the required checks"; k3.classList.add("ok"); }
+  else { $("m-gap").textContent = term(total-60)+" over"; $("m-gap-s").textContent = "Five years, counting every option"; k2.classList.add("bad");
+    $("m-need").textContent = it ? "CEO approval or IT exception" : "CEO written approval"; $("m-need-s").textContent = it ? "Document the basis for the exception" : "Otherwise recompete at five years"; k3.classList.add(it?"warn":"bad"); }
+  let Y = Math.max(6, Math.ceil(total/12)); if(Y>10) Y = Math.min(16, Y + (Y%2)); const max = Y*12;
+  const segs = [];
+  let s = 0;
+  const push = (len,type) => { const e = s+len; if(len<=0) return;
+    if(s<60 && e>60){ segs.push([s,60,type]); segs.push([60,e,"over"]); }
+    else segs.push([s,e, s>=60 ? "over" : type]);
+    s = e; };
+  push(base,"base"); for(let i=0;i<n;i++) push(each,"opt");
+  $("m-track").innerHTML = segs.map(g=>{ const l=Math.min(g[0],max), r=Math.min(g[1],max); return r>l ? `<i class="${g[2]}" style="left:${l/max*100}%;width:${(r-l)/max*100}%"></i>` : ""; }).join("");
+  $("m-cap").style.left = (60/max*100)+"%";
+  const yrs = max/12, step = yrs>10 ? 2 : 1;
+  let lab=""; for(let y=0;y<=yrs;y+=step) lab += `<span style="left:${y*12/max*100}%">${y}${y===0?"":" yr"}</span>`;
+  $("m-scale").innerHTML = lab;
+  const N=[];
+  if(over && !it) N.push(["stop","Without the CEO’s written approval, the contract must be recompeted at the end of five years (Section 14.4)."]);
+  if(over && it) N.push(["","Legacy software, ERP and critical IT systems may be excepted where re-solicitation or replacement would bring substantial cost, disruption or risk (Section 14.4)."]);
+  if(!over) N.push(["ok","The full term, with every option exercised, fits within the five-year limit (Section 14.4)."]);
+  if(n>0) N.push(["","Before each option is exercised, re-verify SAM.gov and evaluate the vendor’s performance (Sections 6.6 and 13). Option values also count toward the procurement tier."]);
+  $("m-alerts").innerHTML = alertHTML(N);
+}
+mIn.forEach(el=>el.addEventListener(el.type==="checkbox"?"change":"input",calcTerm));
+calcTerm();
+})();
+
+/* ---------- Checklist ---------- */
+(function(){
+const $ = id => document.getElementById(id);
+const CK = [
+ {g:"Plan the purchase", items:[
+  {id:"p-allow",k:1,t:"<strong>Confirm the cost is allowable and funded</strong> before starting the procurement.",s:"11.5; 14.5"},
+  {id:"p-total",k:1,t:"<strong>Add up the total anticipated cost</strong>, including every phase, renewal and option, and use that tier.",s:"5"},
+  {id:"p-split",k:1,t:"<strong>Don’t split, stagger or restructure the need</strong> to land under a threshold.",s:"5; 6.2"},
+  {id:"p-req",t:"<strong>Have the Project or Program Manager certify the requisition</strong>: consistent with grant requirements, funds authorized, approvals granted.",s:"6"},
+  {id:"p-spec",w:"gt5",t:"<strong>Keep out any vendor that helped write the specifications</strong>, requirements or statement of work.",s:"6.1"},
+  {id:"p-fed",k:1,w:"fed",t:"<strong>Apply 2 C.F.R. Part 200</strong> procurement methods and required contract provisions on top of ARC’s thresholds; follow the stricter rule.",s:"5.6"},
+  {id:"p-it",w:"it",t:"<strong>Coordinate with OIT</strong> and get its review for compatibility and security.",s:"11.7; 12"}
+ ]},
+ {g:"Get competition", items:[
+  {id:"c-micro",w:"micro comp",t:"<strong>Compare prices</strong> online, by phone or from prior knowledge to confirm the price is fair.",s:"5.1"},
+  {id:"c-small",w:"small comp",t:"<strong>Get written quotes from at least three vendors</strong> when practical and attach them to the purchase request.",s:"5.2"},
+  {id:"c-med",w:"medium comp",t:"<strong>Solicit written quotes or proposals from multiple vendors</strong> with clear specifications or a statement of work.",s:"5.3"},
+  {id:"c-few",w:"mid comp",t:"<strong>Document your outreach if fewer than three respond</strong>, including vendor non-responses.",s:"5.2; 5.3"},
+  {id:"c-maj",k:1,w:"major comp",t:"<strong>Issue a formal sealed IFB or RFP</strong> and advertise it on ARC’s website and in the legal organ.",s:"5.4"},
+  {id:"c-eval",w:"major comp",t:"<strong>Evaluate only against the pre-published criteria</strong>; award to the lowest responsive, responsible bidder or the best-value proposal.",s:"5.4; 6.3"},
+  {id:"c-n1",k:1,w:"nonc",t:"<strong>Write the non-competitive justification</strong> citing which of the four circumstances applies, before award.",s:"7"},
+  {id:"c-n2",w:"nonc",t:"<strong>Have the Department Head or designee review it and the Procurement Administrator approve it.</strong>",s:"7"},
+  {id:"c-n3",k:1,w:"nonc fed",t:"<strong>Get any required funding-agency approval</strong> before award.",s:"7"},
+  {id:"c-co1",w:"coop",t:"<strong>Confirm the cooperative contract was competitively awarded</strong> and includes the clauses your funding requires.",s:"9.2"},
+  {id:"c-co2",w:"coop",t:"<strong>Record the contract source and number</strong> in the procurement file; Procurement documents that pricing is favorable.",s:"9.2; 9.7"}
+ ]},
+ {g:"Approve and award", items:[
+  {id:"a-dd",w:"micro",t:"<strong>Get Department Director approval</strong> for the procurement process.",s:"5.1"},
+  {id:"a-co",w:"gt5",t:"<strong>Get Chief Officer (Division Head) approval</strong> for the procurement process.",s:"5.2–5.4"},
+  {id:"a-sam",k:1,t:"<strong>Have Procurement verify SAM.gov</strong> that the vendor isn’t suspended or debarred, and file the result.",s:"6.6"},
+  {id:"a-written",w:"gt5",t:"<strong>Put the contract in writing</strong>: scope, schedule, term, pricing or not-to-exceed amount and all required clauses, on an ARC template where practicable.",s:"14.1; 14.2"},
+  {id:"a-legal",w:"gt25",t:"<strong>Have Legal or Procurement review the written contract</strong> for required terms.",s:"5.3; 14.3"},
+  {id:"a-term",w:"gt5",t:"<strong>Keep the total term to five years or less</strong>, every option included, unless the CEO approves more in writing.",s:"14.4"},
+  {id:"a-s0",w:"micro",t:"<strong>Have the Procurement Administrator execute any purchase order.</strong> Agreements and contracts go through the ERP with a PO.",s:"5.1; 15.2"},
+  {id:"a-s1",w:"small",t:"<strong>Have the Chief Officer sign</strong>, or a delegate named in writing.",s:"5.2"},
+  {id:"a-s2",w:"medium",t:"<strong>Have the CEO sign</strong>, or a delegate named in writing.",s:"5.3"},
+  {id:"a-s3",k:1,w:"major",t:"<strong>Have the CEO sign and the Board Chair countersign.</strong>",s:"5.4"}
+ ]},
+ {g:"Manage the contract", items:[
+  {id:"m-pm",w:"gt5",t:"<strong>Make sure a Project Manager is named</strong> to monitor and document vendor performance.",s:"13"},
+  {id:"m-amend",k:1,w:"amend",t:"<strong>Route amendments through Procurement with Legal</strong>; material changes to scope, term, value or funding may need a new procurement.",s:"14.7"},
+  {id:"m-cross",w:"amend",t:"<strong>Re-check signature authority</strong> when an amendment moves the total into a higher tier, especially over $100,000.",s:"5.4"},
+  {id:"m-renew",w:"amend",t:"<strong>Before any renewal or extension, re-verify SAM.gov and evaluate performance.</strong>",s:"6.6; 13"},
+  {id:"m-rec",t:"<strong>Keep the full record in ARC’s designated systems</strong>: approvals, agreements, amendments, certifications, performance records and invoices. Aging and Health Resources records stay at least six years after final payment.",s:"14.8; 20.7"}
+ ]},
+ {g:"Ethics", items:[
+  {id:"e-coi",k:1,t:"<strong>Disclose any actual or potential conflict in writing to the Chief Legal Officer</strong> and stay out of the decision until it’s resolved.",s:"6.4; 18.6.4"},
+  {id:"e-gain",t:"<strong>Accept no bribes, bonuses, special benefits or unusual price breaks</strong> from vendors.",s:"18.3"}
+ ]},
+ {g:"For approvers and signers", items:[
+  {id:"r-limit",k:1,w:"appr",t:"<strong>Approve and sign only within your delegated limits</strong>; delegations must be in writing and on file with the Procurement Administrator.",s:"4.1; 11.1"},
+  {id:"r-budget",w:"appr",t:"<strong>Verify budget availability</strong> before approving.",s:"11.5"},
+  {id:"r-file",w:"appr",t:"<strong>Confirm the file shows the right competition for the tier</strong>, or an approved exception.",s:"5; 7"},
+  {id:"r-split",w:"appr",t:"<strong>Watch for split or staggered purchases.</strong>",s:"6.2; 15.4"}
+ ]}
+];
+const KEY="arc-procurement-checklist-v1";
+let st={a:"small",opts:{},done:{}};
+try{ const v=JSON.parse(localStorage.getItem(KEY)||"null"); if(v&&v.done) st=Object.assign(st,v); }catch(e){}
+const save=()=>{ try{ localStorage.setItem(KEY,JSON.stringify(st)); }catch(e){} };
+const has = t => {
+  if(["micro","small","medium","major"].includes(t)) return st.a===t;
+  if(t==="gt5") return st.a!=="micro";
+  if(t==="gt25") return st.a==="medium"||st.a==="major";
+  if(t==="mid") return st.a==="small"||st.a==="medium";
+  if(t==="comp") return !st.opts.nonc && !st.opts.coop;
+  return !!st.opts[t];
+};
+const applies = w => !w || w.split(" ").every(has);
+$("ck-groups").innerHTML = CK.map(g=>`<div class="ck-group"><h3>${g.g} <small data-c></small></h3><ul class="ck-list">${g.items.map(it=>`<li data-w="${it.w||""}"><label class="ck-item${it.k?" ck-key":""}"><input type="checkbox" data-id="${it.id}"><span class="ck-t">${it.t}<span class="ck-src">Policy: ${it.s}</span></span></label></li>`).join("")}</ul></div>`).join("");
+function render(){
+  let total=0, done=0;
+  document.querySelectorAll("#ck-groups .ck-group").forEach(gr=>{
+    let gt=0, gd=0;
+    gr.querySelectorAll("li").forEach(li=>{
+      const show=applies(li.dataset.w), cb=li.querySelector("input");
+      li.hidden=!show; cb.checked=!!st.done[cb.dataset.id];
+      if(show){ gt++; if(cb.checked) gd++; }
+    });
+    gr.hidden=!gt; gr.querySelector("[data-c]").textContent=`${gd} of ${gt}`;
+    total+=gt; done+=gd;
+  });
+  $("ck-count").textContent = total && done===total ? `All ${total} done` : `${done} of ${total} done`;
+  $("ck-bar").style.width = total ? (100*done/total)+"%" : "0";
+}
+const btns=[...document.querySelectorAll("#ck-aSeg button")];
+const sync=()=>btns.forEach(b=>b.setAttribute("aria-pressed", b.dataset.v===st.a?"true":"false"));
+btns.forEach(b=>b.addEventListener("click",()=>{ st.a=b.dataset.v; sync(); save(); render(); }));
+sync();
+document.querySelectorAll("#ck-opts input").forEach(cb=>{ cb.checked=!!st.opts[cb.dataset.o]; cb.addEventListener("change",()=>{ st.opts[cb.dataset.o]=cb.checked; save(); render(); }); });
+$("ck-groups").addEventListener("change",e=>{ const id=e.target.dataset.id; if(!id) return; if(e.target.checked) st.done[id]=1; else delete st.done[id]; save(); render(); });
+$("ck-reset").addEventListener("click",()=>{ st.done={}; save(); render(); });
+render();
+})();
+
+/* ---------- Chapters: one section at a time, routed on the hash ---------- */
+(function(){
+  const chapters=[...document.querySelectorAll("[data-chapter]")];
+  const nav=document.querySelector(".nav");
+  const bar=document.getElementById("chapter-bar");
+  const row=bar.querySelector(".nav-inner");
+  const links=[...bar.querySelectorAll("a[href^='#']")];
+  if(!chapters.length) return;
+  links.forEach(a=>{a.dataset.label=a.textContent.trim();});
+  const titleOf=id=>{const a=links.find(l=>l.getAttribute("href")==="#"+id);return a?a.dataset.label:id;};
+  const baseTitle=document.title;
+  chapters.forEach((ch,i)=>{
+    const prev=chapters[i-1],next=chapters[i+1];
+    ch.insertAdjacentHTML("beforeend",`<nav class="pager" aria-label="Chapter navigation">${prev?`<a class="prev" href="#${prev.id}"><small>Previous</small><span>${titleOf(prev.id)}</span></a>`:""}${next?`<a class="next" href="#${next.id}"><small>Next</small><span>${titleOf(next.id)}</span></a>`:""}</nav>`);
+  });
+  document.documentElement.classList.add("chapters");
+  function fit(){ nav.classList.remove("rows"); nav.classList.toggle("rows",row.scrollWidth>row.clientWidth+1); }
+  let pending=0;
+  window.addEventListener("resize",()=>{if(!pending)pending=requestAnimationFrame(()=>{pending=0;fit();});});
+  if(document.fonts&&document.fonts.ready) document.fonts.ready.then(fit);
+  function toTop(){try{window.scrollTo({top:0,left:0,behavior:"instant"});}catch(e){window.scrollTo(0,0);}}
+  let first=true;
+  function showChapter(){
+    let id=""; try{id=decodeURIComponent(location.hash.slice(1));}catch(e){}
+    const target=chapters.find(c=>c.id===id)||chapters[0];
+    chapters.forEach(c=>c.hidden=c!==target);
+    links.forEach(a=>{if(a.getAttribute("href")==="#"+target.id)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current");});
+    document.title=(target===chapters[0]?"":titleOf(target.id)+" | ")+baseTitle;
+    toTop();
+    if(!first){ const h=target.querySelector("h1,h2"); if(h){h.setAttribute("tabindex","-1");try{h.focus({preventScroll:true});}catch(e){}} }
+    first=false;
+  }
+  document.addEventListener("click",e=>{
+    const a=e.target.closest("a[href^='#']"); if(!a) return;
+    const id=a.getAttribute("href").slice(1);
+    if(!chapters.some(c=>c.id===id)) return;
+    e.preventDefault();
+    if(location.hash==="#"+id) showChapter(); else location.hash=id;
+  });
+  window.addEventListener("hashchange",showChapter);
+  showChapter(); fit();
+  window.addEventListener("load",()=>setTimeout(toTop,0));
+})();
+</script>
+</body>
+</html>
